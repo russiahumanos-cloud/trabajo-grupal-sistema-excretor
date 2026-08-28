@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trabajo Grupal | Sistema Excretor</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#020914;
+    color:white;
+}
+
+nav{
+    background:#01060e;
+    border-bottom:1px solid #1c3d5c;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#35aaff;
+}
+
+.menu{
+    display:flex;
+    gap:25px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#35aaff;
+}
+
+.encabezado{
+    text-align:center;
+    padding:75px 20px 50px;
+    background:radial-gradient(circle,#073b68,#020914 65%);
+}
+
+.encabezado h1{
+    font-family:Georgia,serif;
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.azul{
+    color:#35aaff;
+}
+
+.encabezado p{
+    color:#c9d9e8;
+    font-size:18px;
+}
+
+.contenido{
+    max-width:1000px;
+    margin:auto;
+    padding:45px 20px 70px;
+}
+
+.datos{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-bottom:35px;
+}
+
+.dato{
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:16px;
+    padding:25px;
+}
+
+.dato h2{
+    color:#35aaff;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.dato p{
+    color:#d5e2ee;
+    font-size:18px;
+}
+
+.integrantes{
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:18px;
+    padding:35px;
+}
+
+.integrantes h2{
+    color:#35aaff;
+    margin-bottom:25px;
+}
+
+.persona{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:18px;
+    margin-bottom:12px;
+    background:#0b233d;
+    border-radius:12px;
+}
+
+.numero{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#1467df;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.persona p{
+    font-size:17px;
+}
+
+.pendiente{
+    color:#8fa8bd;
+    font-style:italic;
+}
+
+.volver{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 24px;
+    background:#1467df;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#01060e;
+    color:#91a8bc;
+}
+
+@media(max-width:700px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    .encabezado h1{
+        font-size:43px;
+    }
+
+    .datos{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🫘 SISTEMA <span>EXCRETOR</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">INICIO</a>
+        <a href="organos.html">ÓRGANOS</a>
+        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+        <a href="enfermedades.html">ENFERMEDADES</a>
+        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+        <a href="grupo.html">GRUPO</a>
+    </div>
+
+</nav>
+
+
+<section class="encabezado">
+
+    <h1>Trabajo <span class="azul">Grupal</span></h1>
+
+    <p>
+        Exposición de Anatomía · Sistema Excretor
+    </p>
+
+</section>
+
+
+<main class="contenido">
+
+
+    <section class="datos">
+
+        <div class="dato">
+
+            <h2>📚 CURSO</h2>
+
+            <p>Anatomía</p>
+
+        </div>
+
+
+        <div class="dato">
+
+            <h2>🫘 TEMA</h2>
+
+            <p>Sistema Excretor</p>
+
+        </div>
+
+
+        <div class="dato">
+
+            <h2>🧑‍🏫 DOCENTE</h2>
+
+            <p class="pendiente">Por completar</p>
+
+        </div>
+
+
+        <div class="dato">
+
+            <h2>🏫 INSTITUCIÓN</h2>
+
+            <p>Instituto Antonio Lorena de Cusco</p>
+
+        </div>
+
+    </section>
+
+
+    <section class="integrantes">
+
+        <h2>👥 Integrantes del grupo</h2>
+
+
+        <div class="persona">
+
+            <div class="numero">1</div>
+
+            <p>
+                Russell Alexis Humana Gutierres
+            </p>
+
+        </div>
+
+
+        <div class="persona">
+
+            <div class="numero">2</div>
+
+            <p>
+                Fabiola Fuallpatuiro Bautista
+            </p>
+
+        </div>
+
+
+        <div class="persona">
+
+            <div class="numero">3</div>
+
+            <p class="pendiente">
+                Integrante pendiente
+            </p>
+
+        </div>
+
+
+        <div class="persona">
+
+            <div class="numero">4</div>
+
+            <p class="pendiente">
+                Integrante pendiente
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+    <a class="volver" href="index.html">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+
+<footer>
+    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+</footer>
+
+</body>
+</html>

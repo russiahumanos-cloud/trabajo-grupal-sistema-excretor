@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bibliografía | Sistema Excretor</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#020914;
+    color:white;
+}
+
+nav{
+    background:#01060e;
+    border-bottom:1px solid #1c3d5c;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#35aaff;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#35aaff;
+}
+
+.encabezado{
+    text-align:center;
+    padding:70px 20px 45px;
+    background:radial-gradient(circle,#073b68,#020914 65%);
+}
+
+.encabezado h1{
+    font-family:Georgia,serif;
+    font-size:58px;
+    margin-bottom:15px;
+}
+
+.azul{
+    color:#35aaff;
+}
+
+.encabezado p{
+    color:#c9d9e8;
+    font-size:18px;
+}
+
+.contenido{
+    max-width:950px;
+    margin:auto;
+    padding:45px 20px 70px;
+}
+
+.fuente{
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:16px;
+    padding:25px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.fuente:hover{
+    transform:translateY(-4px);
+    border-color:#35aaff;
+    box-shadow:0 0 20px #073b65;
+}
+
+.numero{
+    color:#35aaff;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.fuente h2{
+    margin-bottom:10px;
+}
+
+.fuente p{
+    color:#d5e2ee;
+    line-height:1.7;
+}
+
+.fuente a{
+    display:inline-block;
+    margin-top:12px;
+    color:#48b8ff;
+    text-decoration:none;
+}
+
+.volver{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 24px;
+    background:#1467df;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#01060e;
+    color:#91a8bc;
+}
+
+@media(max-width:700px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .encabezado h1{
+        font-size:43px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🫘 SISTEMA <span>EXCRETOR</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">INICIO</a>
+        <a href="organos.html">ÓRGANOS</a>
+        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+        <a href="enfermedades.html">ENFERMEDADES</a>
+        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+    </div>
+
+</nav>
+
+
+<section class="encabezado">
+
+    <h1>Bibliografía <span class="azul">académica</span></h1>
+
+    <p>
+        Fuentes utilizadas para la elaboración de la exposición.
+    </p>
+
+</section>
+
+
+<main class="contenido">
+
+
+    <div class="fuente">
+
+        <div class="numero">01</div>
+
+        <h2>OpenStax</h2>
+
+        <p>
+            Anatomía y fisiología humana. Recurso educativo
+            universitario sobre la estructura y funcionamiento
+            del sistema urinario.
+        </p>
+
+        <a href="https://openstax.org/" target="_blank">
+            Consultar fuente →
+        </a>
+
+    </div>
+
+
+    <div class="fuente">
+
+        <div class="numero">02</div>
+
+        <h2>MedlinePlus</h2>
+
+        <p>
+            Información médica y educativa sobre los riñones,
+            las vías urinarias y diferentes enfermedades
+            relacionadas con el sistema urinario.
+        </p>
+
+        <a href="https://medlineplus.gov/spanish/kidneydiseases.html" target="_blank">
+            Consultar fuente →
+        </a>
+
+    </div>
+
+
+    <div class="fuente">
+
+        <div class="numero">03</div>
+
+        <h2>National Institute of Diabetes and Digestive and Kidney Diseases</h2>
+
+        <p>
+            Información científica sobre la función de los riñones,
+            las enfermedades renales y el cuidado del sistema urinario.
+        </p>
+
+        <a href="https://www.niddk.nih.gov/" target="_blank">
+            Consultar fuente →
+        </a>
+
+    </div>
+
+
+    <div class="fuente">
+
+        <div class="numero">04</div>
+
+        <h2>Manual MSD</h2>
+
+        <p>
+            Manual médico con información sobre anatomía,
+            funcionamiento y enfermedades del aparato urinario.
+        </p>
+
+        <a href="https://www.msdmanuals.com/es/" target="_blank">
+            Consultar fuente →
+        </a>
+
+    </div>
+
+
+    <a class="volver" href="index.html">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+
+<footer>
+    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+</footer>
+
+</body>
+</html>

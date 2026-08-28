@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Enfermedades | Sistema Excretor</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#020914;
+    color:white;
+}
+
+nav{
+    background:#01060e;
+    border-bottom:1px solid #1c3d5c;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#35aaff;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#35aaff;
+}
+
+.encabezado{
+    text-align:center;
+    padding:70px 20px 45px;
+    background:radial-gradient(circle,#073b68,#020914 65%);
+}
+
+.encabezado h1{
+    font-family:Georgia,serif;
+    font-size:58px;
+    margin-bottom:15px;
+}
+
+.azul{
+    color:#35aaff;
+}
+
+.encabezado p{
+    color:#c9d9e8;
+    font-size:18px;
+}
+
+.contenido{
+    max-width:1100px;
+    margin:auto;
+    padding:45px 20px 70px;
+}
+
+.enfermedades{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:18px;
+    padding:30px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#35aaff;
+    box-shadow:0 0 25px #073b65;
+}
+
+.icono{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:#35aaff;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#d5e2ee;
+    line-height:1.7;
+}
+
+.prevencion{
+    margin-top:30px;
+    padding:30px;
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:18px;
+}
+
+.prevencion h2{
+    color:#35aaff;
+    margin-bottom:18px;
+}
+
+.prevencion ul{
+    padding-left:25px;
+}
+
+.prevencion li{
+    color:#d5e2ee;
+    margin-bottom:12px;
+    line-height:1.6;
+}
+
+.volver{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 24px;
+    background:#1467df;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#01060e;
+    color:#91a8bc;
+}
+
+@media(max-width:700px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .encabezado h1{
+        font-size:43px;
+    }
+
+    .enfermedades{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🫘 SISTEMA <span>EXCRETOR</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">INICIO</a>
+        <a href="organos.html">ÓRGANOS</a>
+        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+        <a href="enfermedades.html">ENFERMEDADES</a>
+        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+    </div>
+
+</nav>
+
+
+<section class="encabezado">
+
+    <h1>Enfermedades del <span class="azul">sistema urinario</span></h1>
+
+    <p>
+        Algunas alteraciones que pueden afectar al sistema excretor.
+    </p>
+
+</section>
+
+
+<main class="contenido">
+
+    <div class="enfermedades">
+
+        <div class="card">
+
+            <div class="icono">🪨</div>
+
+            <h2>Cálculos renales</h2>
+
+            <p>
+                Son depósitos sólidos que pueden formarse dentro
+                de los riñones. Pueden desplazarse por las vías
+                urinarias y producir dolor y dificultad para eliminar
+                la orina.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icono">🦠</div>
+
+            <h2>Infección urinaria</h2>
+
+            <p>
+                Es una infección que puede afectar diferentes partes
+                del sistema urinario. Puede producir síntomas como
+                ardor al orinar, necesidad frecuente de orinar y
+                molestias en la zona urinaria.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icono">🫘</div>
+
+            <h2>Enfermedad renal</h2>
+
+            <p>
+                Algunas enfermedades pueden disminuir progresivamente
+                la capacidad de los riñones para realizar sus funciones,
+                afectando la eliminación de sustancias de desecho.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icono">🩸</div>
+
+            <h2>Hematuria</h2>
+
+            <p>
+                Es la presencia de sangre en la orina. Puede tener
+                diferentes causas y requiere una evaluación profesional
+                para determinar su origen.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <section class="prevencion">
+
+        <h2>🛡️ Cuidado del sistema urinario</h2>
+
+        <ul>
+
+            <li>Mantener una hidratación adecuada.</li>
+
+            <li>Mantener buenos hábitos de higiene.</li>
+
+            <li>No automedicarse.</li>
+
+            <li>Consultar a un profesional ante síntomas persistentes.</li>
+
+            <li>Realizar controles médicos cuando sean recomendados.</li>
+
+        </ul>
+
+    </section>
+
+
+    <a class="volver" href="index.html">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+
+<footer>
+    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+</footer>
+
+</body>
+</html>

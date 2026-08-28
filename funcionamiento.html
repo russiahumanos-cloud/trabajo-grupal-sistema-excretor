@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Funcionamiento | Sistema Excretor</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#020914;
+    color:white;
+}
+
+nav{
+    background:#01060e;
+    border-bottom:1px solid #1c3d5c;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#35aaff;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#35aaff;
+}
+
+.encabezado{
+    text-align:center;
+    padding:70px 20px 45px;
+    background:radial-gradient(circle,#073b68,#020914 65%);
+}
+
+.encabezado h1{
+    font-family:Georgia,serif;
+    font-size:58px;
+    margin-bottom:15px;
+}
+
+.azul{
+    color:#35aaff;
+}
+
+.encabezado p{
+    color:#c9d9e8;
+    font-size:18px;
+}
+
+.contenido{
+    max-width:1000px;
+    margin:auto;
+    padding:45px 20px 70px;
+}
+
+.paso{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:18px;
+    padding:25px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.paso:hover{
+    transform:translateX(6px);
+    border-color:#35aaff;
+}
+
+.numero{
+    min-width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#1467df;
+    font-size:25px;
+    font-weight:bold;
+}
+
+.paso h2{
+    color:#35aaff;
+    margin-bottom:8px;
+}
+
+.paso p{
+    color:#d5e2ee;
+    line-height:1.7;
+}
+
+.flujo{
+    margin:40px 0;
+    padding:30px;
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:18px;
+    text-align:center;
+}
+
+.flujo h2{
+    color:#35aaff;
+    margin-bottom:25px;
+}
+
+.ruta{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.ruta div{
+    padding:15px 20px;
+    background:#0c2945;
+    border-radius:10px;
+    border:1px solid #32658f;
+}
+
+.flecha{
+    color:#35aaff;
+    font-size:25px;
+}
+
+.volver{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 24px;
+    background:#1467df;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#01060e;
+    color:#91a8bc;
+}
+
+@media(max-width:700px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .encabezado h1{
+        font-size:43px;
+    }
+
+    .paso{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🫘 SISTEMA <span>EXCRETOR</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">INICIO</a>
+        <a href="organos.html">ÓRGANOS</a>
+        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+        <a href="enfermedades.html">ENFERMEDADES</a>
+        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+    </div>
+
+</nav>
+
+
+<section class="encabezado">
+
+    <h1>¿Cómo <span class="azul">funciona?</span></h1>
+
+    <p>
+        Proceso de formación y eliminación de la orina.
+    </p>
+
+</section>
+
+
+<main class="contenido">
+
+
+    <div class="paso">
+
+        <div class="numero">1</div>
+
+        <div>
+            <h2>Filtración de la sangre</h2>
+
+            <p>
+                La sangre llega a los riñones. En las nefronas,
+                estructuras funcionales del riñón, se realiza la
+                filtración de sustancias presentes en la sangre.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="paso">
+
+        <div class="numero">2</div>
+
+        <div>
+            <h2>Reabsorción</h2>
+
+            <p>
+                Durante este proceso, el organismo recupera
+                agua y sustancias útiles que necesita conservar.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="paso">
+
+        <div class="numero">3</div>
+
+        <div>
+            <h2>Secreción</h2>
+
+            <p>
+                Algunas sustancias que deben eliminarse pasan
+                desde la sangre hacia el túbulo renal.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="paso">
+
+        <div class="numero">4</div>
+
+        <div>
+            <h2>Formación de la orina</h2>
+
+            <p>
+                Después de la filtración, reabsorción y secreción,
+                se forma la orina, que contiene sustancias de
+                desecho y exceso de agua y sales.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="paso">
+
+        <div class="numero">5</div>
+
+        <div>
+            <h2>Eliminación</h2>
+
+            <p>
+                La orina pasa por los uréteres hasta la vejiga,
+                donde se almacena. Finalmente sale del organismo
+                a través de la uretra durante la micción.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="flujo">
+
+        <h2>🔄 Recorrido de la orina</h2>
+
+        <div class="ruta">
+
+            <div>🫘 Riñones</div>
+
+            <span class="flecha">→</span>
+
+            <div>〽️ Uréteres</div>
+
+            <span class="flecha">→</span>
+
+            <div>💧 Vejiga</div>
+
+            <span class="flecha">→</span>
+
+            <div>🔬 Uretra</div>
+
+        </div>
+
+    </div>
+
+
+    <a class="volver" href="index.html">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+
+<footer>
+    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+</footer>
+
+</body>
+</html>

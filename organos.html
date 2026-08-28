@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Órganos | Sistema Excretor</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#020914;
+    color:white;
+}
+
+nav{
+    background:#01060e;
+    border-bottom:1px solid #1c3d5c;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#35aaff;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#35aaff;
+}
+
+.encabezado{
+    text-align:center;
+    padding:70px 20px 45px;
+    background:radial-gradient(circle,#073b68,#020914 65%);
+}
+
+.encabezado h1{
+    font-family:Georgia,serif;
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.azul{
+    color:#35aaff;
+}
+
+.encabezado p{
+    color:#c9d9e8;
+    font-size:18px;
+}
+
+.contenido{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px 70px;
+}
+
+.organos{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:18px;
+    padding:30px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#35aaff;
+    box-shadow:0 0 25px #073b65;
+}
+
+.icono{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:#35aaff;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#d5e2ee;
+    line-height:1.7;
+}
+
+.volver{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 24px;
+    background:#1467df;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#01060e;
+    color:#91a8bc;
+}
+
+@media(max-width:700px){
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .encabezado h1{
+        font-size:45px;
+    }
+
+    .organos{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🫘 SISTEMA <span>EXCRETOR</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">INICIO</a>
+        <a href="organos.html">ÓRGANOS</a>
+        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+        <a href="enfermedades.html">ENFERMEDADES</a>
+        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+    </div>
+
+</nav>
+
+
+<section class="encabezado">
+
+    <h1>Órganos del <span class="azul">Sistema Excretor</span></h1>
+
+    <p>
+        Conozcamos las principales estructuras del sistema urinario.
+    </p>
+
+</section>
+
+
+<main class="contenido">
+
+    <div class="organos">
+
+        <div class="card">
+
+            <div class="icono">🫘</div>
+
+            <h2>Riñones</h2>
+
+            <p>
+                Son dos órganos ubicados en la región posterior
+                del abdomen. Su función principal es filtrar la
+                sangre, eliminar sustancias de desecho y formar
+                la orina.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icono">〽️</div>
+
+            <h2>Uréteres</h2>
+
+            <p>
+                Son dos conductos musculares que transportan
+                la orina desde cada riñón hasta la vejiga urinaria.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icono">💧</div>
+
+            <h2>Vejiga urinaria</h2>
+
+            <p>
+                Es un órgano muscular hueco que almacena
+                temporalmente la orina hasta que se produce
+                la micción.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icono">🔬</div>
+
+            <h2>Uretra</h2>
+
+            <p>
+                Es el conducto que permite la salida de la orina
+                desde la vejiga hacia el exterior del organismo.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <a class="volver" href="index.html">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+
+<footer>
+    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+</footer>
+
+</body>
+</html>

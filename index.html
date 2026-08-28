@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Excretor - Trabajo Grupal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#020914;
+    color:white;
+}
+
+/* MENÚ */
+
+nav{
+    height:80px;
+    background:#01060e;
+    border-bottom:1px solid #1c3d5c;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 5%;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#35aaff;
+}
+
+.menu{
+    display:flex;
+    gap:35px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#36adff;
+}
+
+/* PORTADA */
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    padding:60px 8%;
+    position:relative;
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at 75% 45%, #06366b 0%, #031a32 30%, #020914 65%);
+}
+
+.texto{
+    width:45%;
+    z-index:2;
+}
+
+.pequeno{
+    color:#36adff;
+    letter-spacing:5px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+h1{
+    font-family:Georgia,serif;
+    font-size:75px;
+    line-height:.95;
+    margin-bottom:25px;
+}
+
+.azul{
+    color:#299ff2;
+}
+
+.grupo{
+    color:#42b8ff;
+    letter-spacing:6px;
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.descripcion{
+    color:#dbe8f5;
+    font-size:18px;
+    line-height:1.7;
+    max-width:500px;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:30px;
+    background:#1467df;
+    padding:17px 28px;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 0 25px #0755aa;
+    transition:.3s;
+}
+
+.boton:hover{
+    transform:translateY(-4px);
+    background:#2584ff;
+}
+
+/* ILUSTRACIÓN */
+
+.anatomia{
+    position:absolute;
+    right:7%;
+    top:50%;
+    transform:translateY(-50%);
+    width:48%;
+    height:550px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.cuerpo{
+    width:400px;
+    height:500px;
+    border:2px solid #1478bd;
+    border-radius:48% 48% 35% 35%;
+    opacity:.25;
+    position:absolute;
+    box-shadow:0 0 50px #075da0;
+}
+
+.rinon{
+    position:absolute;
+    width:100px;
+    height:145px;
+    background:linear-gradient(135deg,#ff716d,#9d151d);
+    border-radius:55% 40% 50% 45%;
+    box-shadow:0 0 35px #ff3030;
+}
+
+.izq{
+    margin-right:210px;
+    transform:rotate(15deg);
+}
+
+.der{
+    margin-left:210px;
+    transform:scaleX(-1) rotate(15deg);
+}
+
+.ureter{
+    position:absolute;
+    width:10px;
+    height:190px;
+    background:#f0a15a;
+    border-radius:10px;
+    top:285px;
+    box-shadow:0 0 12px #ff9d3d;
+}
+
+.u1{
+    margin-right:200px;
+    transform:rotate(-7deg);
+}
+
+.u2{
+    margin-left:200px;
+    transform:rotate(7deg);
+}
+
+.vejiga{
+    position:absolute;
+    top:420px;
+    width:150px;
+    height:100px;
+    background:radial-gradient(circle,#ff8b50,#9d2025);
+    border-radius:45% 45% 50% 50%;
+    box-shadow:0 0 35px #ff432e;
+}
+
+/* TARJETAS */
+
+.contenido{
+    padding:30px 5% 70px;
+}
+
+.tarjetas{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:15px;
+}
+
+.tarjeta{
+    min-height:220px;
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:14px;
+    padding:25px 15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+    border-color:#36adff;
+    box-shadow:0 0 25px #073b65;
+}
+
+.icono{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.tarjeta h2{
+    font-size:17px;
+    margin-bottom:12px;
+}
+
+.tarjeta p{
+    color:#c9d9e8;
+    line-height:1.5;
+    font-size:14px;
+}
+
+/* INFORMACIÓN */
+
+.info{
+    margin-top:25px;
+    padding:35px;
+    background:#06182b;
+    border:1px solid #22527d;
+    border-radius:15px;
+}
+
+.info h2{
+    color:#32aaff;
+    margin-bottom:15px;
+}
+
+.info p{
+    color:#d5e2ee;
+    line-height:1.8;
+}
+
+/* PIE */
+
+footer{
+    padding:30px;
+    text-align:center;
+    background:#01060e;
+    color:#91a8bc;
+}
+
+/* CELULAR */
+
+@media(max-width:900px){
+
+    nav{
+        height:auto;
+        padding:20px;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero{
+        padding:60px 25px;
+    }
+
+    .texto{
+        width:100%;
+    }
+
+    h1{
+        font-size:55px;
+    }
+
+    .anatomia{
+        opacity:.25;
+        right:-120px;
+    }
+
+    .tarjetas{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:550px){
+
+    .tarjetas{
+        grid-template-columns:1fr;
+    }
+
+    .anatomia{
+        display:none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🫘 SISTEMA <span>EXCRETOR</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">INICIO</a>
+        <a href="#organos">ÓRGANOS</a>
+        <a href="#funcionamiento">FUNCIONAMIENTO</a>
+        <a href="#enfermedades">ENFERMEDADES</a>
+        <a href="#bibliografia">BIBLIOGRAFÍA</a>
+        <a href="grupo.html">GRUPO</a> 
+    </div>
+
+</nav>
+
+    <section class="hero">
+
+    <div class="texto">
+
+        <div class="pequeno">
+            ANATOMÍA HUMANA
+        </div>
+
+        <h1>
+            Sistema<br>
+            <span class="azul">Excretor</span>
+        </h1>
+
+        <div class="grupo">
+            — TRABAJO GRUPAL —
+        </div>
+
+        <p class="descripcion">
+            Conjunto de órganos encargados de eliminar
+            sustancias de desecho del organismo y mantener
+            el equilibrio interno del cuerpo humano.
+        </p>
+
+        <a href="#organos" class="boton">
+            📖 EXPLORAR EXPOSICIÓN →
+        </a>
+
+    </div>
+
+
+    <!-- ILUSTRACIÓN DEL SISTEMA URINARIO -->
+
+    <div class="anatomia">
+
+        <div class="cuerpo"></div>
+
+        <div class="rinon izq"></div>
+
+        <div class="rinon der"></div>
+
+        <div class="ureter u1"></div>
+
+        <div class="ureter u2"></div>
+
+        <div class="vejiga"></div>
+
+    </div>
+
+</section>
+
+
+<section class="contenido" id="organos">
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <div class="icono">🫘</div>
+            <h2>RIÑONES</h2>
+            <p>
+                Filtran la sangre y eliminan sustancias
+                de desecho formando la orina.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">〽️</div>
+            <h2>URÉTERES</h2>
+            <p>
+                Transportan la orina desde los riñones
+                hasta la vejiga.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💧</div>
+            <h2>VEJIGA</h2>
+            <p>
+                Almacena temporalmente la orina antes
+                de su eliminación.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🔬</div>
+            <h2>URETRA</h2>
+            <p>
+                Conduce la orina desde la vejiga
+                hacia el exterior.
+            </p>
+        </div>
+
+        <div class="tarjeta" id="funcionamiento">
+            <div class="icono">💧</div>
+            <h2>FUNCIÓN</h2>
+            <p>
+                Elimina desechos y ayuda a mantener
+                el equilibrio del organismo.
+            </p>
+        </div>
+
+        <div class="tarjeta" id="enfermedades">
+            <div class="icono">🩺</div>
+            <h2>IMPORTANCIA</h2>
+            <p>
+                Es fundamental para mantener la
+                homeostasis del cuerpo.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="info" id="bibliografia">
+
+        <h2>¿QUÉ ES EL SISTEMA EXCRETOR?</h2>
+
+        <p>
+            El sistema excretor participa en la eliminación
+            de sustancias de desecho producidas por el
+            organismo. En esta exposición estudiaremos
+            principalmente el sistema urinario, sus órganos,
+            funcionamiento e importancia.
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+</footer>
+
+</body>
+</html>
