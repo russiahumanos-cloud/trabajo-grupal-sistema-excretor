@@ -50,7 +50,9 @@ nav{
 
 .menu{
     display:flex;
-    gap:35px;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
 }
 
 .menu a{
@@ -209,13 +211,29 @@ h1{
 /* TARJETAS */
 
 .contenido{
-    padding:30px 5% 70px;
+    padding:50px 5% 70px;
+}
+
+.titulo-seccion{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.titulo-seccion h2{
+    font-family:Georgia,serif;
+    font-size:38px;
+    color:#36adff;
+    margin-bottom:10px;
+}
+
+.titulo-seccion p{
+    color:#b9cde0;
 }
 
 .tarjetas{
     display:grid;
-    grid-template-columns:repeat(6,1fr);
-    gap:15px;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
 }
 
 .tarjeta{
@@ -240,7 +258,7 @@ h1{
 }
 
 .tarjeta h2{
-    font-size:17px;
+    font-size:19px;
     margin-bottom:12px;
 }
 
@@ -253,7 +271,7 @@ h1{
 /* INFORMACIÓN */
 
 .info{
-    margin-top:25px;
+    margin-top:35px;
     padding:35px;
     background:#06182b;
     border:1px solid #22527d;
@@ -281,7 +299,7 @@ footer{
 
 /* CELULAR */
 
-@media(max-width:900px){
+@media(max-width:1000px){
 
     nav{
         height:auto;
@@ -291,8 +309,6 @@ footer{
     }
 
     .menu{
-        flex-wrap:wrap;
-        justify-content:center;
         gap:15px;
     }
 
@@ -327,12 +343,18 @@ footer{
     .anatomia{
         display:none;
     }
+
+    h1{
+        font-size:48px;
+    }
 }
 
 </style>
 </head>
 
 <body>
+
+<!-- MENÚ -->
 
 <nav>
 
@@ -341,17 +363,27 @@ footer{
     </div>
 
     <div class="menu">
+
         <a href="index.html">INICIO</a>
-        <a href="#organos">ÓRGANOS</a>
-        <a href="#funcionamiento">FUNCIONAMIENTO</a>
-        <a href="#enfermedades">ENFERMEDADES</a>
-        <a href="#bibliografia">BIBLIOGRAFÍA</a>
-        <a href="grupo.html">GRUPO</a> 
+
+        <a href="organos.html">ÓRGANOS</a>
+
+        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+
+        <a href="enfermedades.html">ENFERMEDADES</a>
+
+        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+
+        <a href="grupo.html">GRUPO</a>
+
     </div>
 
 </nav>
 
-    <section class="hero">
+
+<!-- PORTADA -->
+
+<section class="hero">
 
     <div class="texto">
 
@@ -374,7 +406,7 @@ footer{
             el equilibrio interno del cuerpo humano.
         </p>
 
-        <a href="#organos" class="boton">
+        <a href="organos.html" class="boton">
             📖 EXPLORAR EXPOSICIÓN →
         </a>
 
@@ -402,68 +434,97 @@ footer{
 </section>
 
 
-<section class="contenido" id="organos">
+<!-- CONTENIDO -->
+
+<section class="contenido">
+
+    <div class="titulo-seccion">
+
+        <h2>Explora el Sistema Excretor</h2>
+
+        <p>
+            Conoce sus principales órganos y funciones.
+        </p>
+
+    </div>
+
 
     <div class="tarjetas">
 
+
+        <!-- RIÑONES -->
+
         <div class="tarjeta">
+
             <div class="icono">🫘</div>
+
             <h2>RIÑONES</h2>
+
             <p>
                 Filtran la sangre y eliminan sustancias
                 de desecho formando la orina.
             </p>
+
+            <a href="organos.html#rinones" class="boton">
+                Ver información →
+            </a>
+
         </div>
 
+
+        <!-- URÉTERES -->
+
         <div class="tarjeta">
+
             <div class="icono">〽️</div>
+
             <h2>URÉTERES</h2>
+
             <p>
                 Transportan la orina desde los riñones
                 hasta la vejiga.
             </p>
+
         </div>
 
+
+        <!-- VEJIGA -->
+
         <div class="tarjeta">
+
             <div class="icono">💧</div>
+
             <h2>VEJIGA</h2>
+
             <p>
                 Almacena temporalmente la orina antes
                 de su eliminación.
             </p>
+
         </div>
 
+
+        <!-- URETRA -->
+
         <div class="tarjeta">
+
             <div class="icono">🔬</div>
+
             <h2>URETRA</h2>
+
             <p>
                 Conduce la orina desde la vejiga
                 hacia el exterior.
             </p>
-        </div>
 
-        <div class="tarjeta" id="funcionamiento">
-            <div class="icono">💧</div>
-            <h2>FUNCIÓN</h2>
-            <p>
-                Elimina desechos y ayuda a mantener
-                el equilibrio del organismo.
-            </p>
-        </div>
-
-        <div class="tarjeta" id="enfermedades">
-            <div class="icono">🩺</div>
-            <h2>IMPORTANCIA</h2>
-            <p>
-                Es fundamental para mantener la
-                homeostasis del cuerpo.
-            </p>
         </div>
 
     </div>
 
 
-    <div class="info" id="bibliografia">
+    <!-- INFORMACIÓN -->
+
+    <div class="info">
 
         <h2>¿QUÉ ES EL SISTEMA EXCRETOR?</h2>
 
@@ -480,8 +541,12 @@ footer{
 </section>
 
 
+<!-- PIE -->
+
 <footer>
+
     TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+
 </footer>
 
 </body>

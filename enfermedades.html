@@ -7,124 +7,225 @@
 <title>Enfermedades | Sistema Excretor</title>
 
 <style>
+
 *{
     box-sizing:border-box;
     margin:0;
     padding:0;
 }
 
-body{
-    font-family:Arial,sans-serif;
-    background:#020914;
-    color:white;
+html{
+    scroll-behavior:smooth;
 }
 
-nav{
-    background:#01060e;
-    border-bottom:1px solid #1c3d5c;
-    padding:20px 5%;
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#020914;
+    color:white;
+    line-height:1.6;
+}
+
+/* ===== ENCABEZADO ===== */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(2,9,20,0.96);
+    border-bottom:1px solid #123452;
+    backdrop-filter:blur(10px);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 25px;
     display:flex;
-    justify-content:space-between;
     align-items:center;
+    justify-content:space-between;
+    gap:20px;
 }
 
 .logo{
-    font-size:22px;
+    font-size:20px;
     font-weight:bold;
-}
-
-.logo span{
     color:#35aaff;
+    white-space:nowrap;
 }
 
 .menu{
     display:flex;
-    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
 }
 
 .menu a{
-    color:white;
     text-decoration:none;
-    font-weight:bold;
+    color:#d8edff;
+    padding:9px 13px;
+    border-radius:8px;
+    transition:0.3s;
+    font-size:14px;
 }
 
 .menu a:hover{
+    background:#0c3150;
     color:#35aaff;
 }
 
-.encabezado{
-    text-align:center;
-    padding:70px 20px 45px;
-    background:radial-gradient(circle,#073b68,#020914 65%);
-}
+/* ===== HERO ===== */
 
-.encabezado h1{
-    font-family:Georgia,serif;
-    font-size:58px;
-    margin-bottom:15px;
-}
-
-.azul{
-    color:#35aaff;
-}
-
-.encabezado p{
-    color:#c9d9e8;
-    font-size:18px;
-}
-
-.contenido{
-    max-width:1100px;
+.hero{
+    max-width:1200px;
     margin:auto;
-    padding:45px 20px 70px;
+    padding:75px 25px 45px;
+    text-align:center;
 }
 
-.enfermedades{
+.hero h1{
+    font-size:45px;
+    margin-bottom:15px;
+    color:#ffffff;
+}
+
+.hero h1 span{
+    color:#35aaff;
+}
+
+.hero p{
+    max-width:850px;
+    margin:auto;
+    color:#a9c7dc;
+    font-size:17px;
+}
+
+/* ===== CONTENEDOR ===== */
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    padding:20px 25px 70px;
+}
+
+.introduccion{
+    background:#061524;
+    border:1px solid #123452;
+    border-radius:16px;
+    padding:25px;
+    margin-bottom:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.introduccion h2{
+    color:#35aaff;
+    margin-bottom:10px;
+}
+
+.introduccion p{
+    color:#c6dbea;
+}
+
+/* ===== GRID ===== */
+
+.grid{
     display:grid;
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns:repeat(2, 1fr);
     gap:25px;
 }
 
+/* ===== TARJETAS ===== */
+
 .card{
-    background:#06182b;
-    border:1px solid #22527d;
+    background:linear-gradient(145deg,#071a2b,#04111e);
+    border:1px solid #17466a;
     border-radius:18px;
-    padding:30px;
-    transition:.3s;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
 }
 
 .card:hover{
     transform:translateY(-6px);
     border-color:#35aaff;
-    box-shadow:0 0 25px #073b65;
+    box-shadow:0 15px 40px rgba(0,140,255,0.15);
 }
 
-.icono{
-    font-size:48px;
-    margin-bottom:15px;
+/* ===== IMAGEN ===== */
+
+.imagen{
+    height:190px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:
+        radial-gradient(circle at center,
+        rgba(53,170,255,0.18),
+        rgba(2,9,20,0.95) 70%);
+    border-bottom:1px solid #123452;
+}
+
+.imagen span{
+    font-size:90px;
+    filter:drop-shadow(0 0 15px rgba(53,170,255,0.35));
+}
+
+/* ===== CONTENIDO ===== */
+
+.card-content{
+    padding:24px;
 }
 
 .card h2{
     color:#35aaff;
     margin-bottom:12px;
+    font-size:23px;
 }
 
 .card p{
-    color:#d5e2ee;
-    line-height:1.7;
+    color:#c6dbea;
+    margin-bottom:15px;
 }
 
+/* ===== FUENTE ===== */
+
+.fuente{
+    margin-top:18px;
+    padding:13px 15px;
+    border-left:3px solid #35aaff;
+    background:#03101c;
+    border-radius:6px;
+    color:#91bad3;
+    font-size:13px;
+    line-height:1.5;
+}
+
+.fuente strong{
+    color:#35aaff;
+}
+
+.fuente a{
+    color:#72c7ff;
+    text-decoration:none;
+}
+
+.fuente a:hover{
+    text-decoration:underline;
+}
+
+/* ===== PREVENCIÓN ===== */
+
 .prevencion{
-    margin-top:30px;
-    padding:30px;
-    background:#06182b;
-    border:1px solid #22527d;
+    margin-top:40px;
+    background:#061524;
+    border:1px solid #17466a;
     border-radius:18px;
+    padding:30px;
 }
 
 .prevencion h2{
     color:#35aaff;
-    margin-bottom:18px;
+    margin-bottom:20px;
 }
 
 .prevencion ul{
@@ -132,181 +233,459 @@ nav{
 }
 
 .prevencion li{
-    color:#d5e2ee;
-    margin-bottom:12px;
-    line-height:1.6;
+    margin:10px 0;
+    color:#c6dbea;
 }
 
-.volver{
-    display:inline-block;
-    margin-top:35px;
-    padding:14px 24px;
-    background:#1467df;
-    border-radius:8px;
-    color:white;
-    text-decoration:none;
-    font-weight:bold;
+/* ===== AVISO ===== */
+
+.aviso{
+    margin-top:30px;
+    padding:18px;
+    border-radius:12px;
+    background:#071b2b;
+    border:1px solid #17466a;
+    color:#a9c7dc;
+    font-size:14px;
 }
+
+/* ===== FOOTER ===== */
 
 footer{
     text-align:center;
-    padding:30px;
-    background:#01060e;
-    color:#91a8bc;
+    padding:30px 20px;
+    border-top:1px solid #123452;
+    background:#01070e;
+    color:#7395ab;
+    font-size:14px;
 }
 
-@media(max-width:700px){
+/* ===== RESPONSIVE ===== */
 
-    nav{
+@media(max-width:800px){
+
+    .navbar{
         flex-direction:column;
-        gap:20px;
     }
 
-    .menu{
-        flex-wrap:wrap;
-        justify-content:center;
-        gap:15px;
-    }
-
-    .encabezado h1{
-        font-size:43px;
-    }
-
-    .enfermedades{
+    .grid{
         grid-template-columns:1fr;
     }
+
+    .hero h1{
+        font-size:35px;
+    }
+
 }
+
 </style>
 </head>
 
 <body>
 
-<nav>
+<!-- ===== NAVBAR ===== -->
 
-    <div class="logo">
-        🫘 SISTEMA <span>EXCRETOR</span>
-    </div>
+<header>
 
-    <div class="menu">
-        <a href="index.html">INICIO</a>
-        <a href="organos.html">ÓRGANOS</a>
-        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
-        <a href="enfermedades.html">ENFERMEDADES</a>
-        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
-    </div>
+<div class="navbar">
 
-</nav>
+<div class="logo">
+🫘 SISTEMA EXCRETOR
+</div>
+
+<div class="menu">
+
+<a href="index.html">INICIO</a>
+<a href="organos.html">ÓRGANOS</a>
+<a href="funcionamiento.html">FUNCIONAMIENTO</a>
+<a href="enfermedades.html">ENFERMEDADES</a>
+<a href="bibliografia.html">BIBLIOGRAFÍA</a>
+<a href="grupo.html">GRUPO</a>
+
+</div>
+
+</div>
+
+</header>
 
 
-<section class="encabezado">
+<!-- ===== HERO ===== -->
 
-    <h1>Enfermedades del <span class="azul">sistema urinario</span></h1>
+<section class="hero">
 
-    <p>
-        Algunas alteraciones que pueden afectar al sistema excretor.
-    </p>
+<h1>🩺 <span>Enfermedades</span> del sistema urinario</h1>
+
+<p>
+Conoce algunas de las enfermedades y alteraciones más importantes
+que pueden afectar a los riñones y a las vías urinarias.
+</p>
 
 </section>
 
 
-<main class="contenido">
+<!-- ===== CONTENIDO ===== -->
 
-    <div class="enfermedades">
+<main class="contenedor">
 
-        <div class="card">
+<div class="introduccion">
 
-            <div class="icono">🪨</div>
+<h2>Importancia de conocer estas enfermedades</h2>
 
-            <h2>Cálculos renales</h2>
+<p>
+Las enfermedades del sistema urinario pueden afectar los riñones,
+la vejiga, los uréteres, la uretra y otras estructuras relacionadas.
+Reconocer sus principales características permite identificar señales
+de alerta y buscar atención sanitaria de manera oportuna.
+</p>
 
-            <p>
-                Son depósitos sólidos que pueden formarse dentro
-                de los riñones. Pueden desplazarse por las vías
-                urinarias y producir dolor y dificultad para eliminar
-                la orina.
-            </p>
-
-        </div>
+</div>
 
 
-        <div class="card">
+<!-- ===== ENFERMEDADES ===== -->
 
-            <div class="icono">🦠</div>
-
-            <h2>Infección urinaria</h2>
-
-            <p>
-                Es una infección que puede afectar diferentes partes
-                del sistema urinario. Puede producir síntomas como
-                ardor al orinar, necesidad frecuente de orinar y
-                molestias en la zona urinaria.
-            </p>
-
-        </div>
+<div class="grid">
 
 
-        <div class="card">
+<!-- 1 -->
 
-            <div class="icono">🫘</div>
+<article class="card">
 
-            <h2>Enfermedad renal</h2>
+<div class="imagen">
+<span>🦠</span>
+</div>
 
-            <p>
-                Algunas enfermedades pueden disminuir progresivamente
-                la capacidad de los riñones para realizar sus funciones,
-                afectando la eliminación de sustancias de desecho.
-            </p>
+<div class="card-content">
 
-        </div>
+<h2>1. Infección urinaria</h2>
 
+<p>
+Es una infección que puede afectar diferentes partes del aparato
+urinario. Puede producir ardor al orinar, aumento de la frecuencia
+urinaria, dolor y otros síntomas. Si la infección asciende hacia
+los riñones puede producir complicaciones.
+</p>
 
-        <div class="card">
+<div class="fuente">
 
-            <div class="icono">🩸</div>
+<strong>Fuente oficial:</strong> Ministerio de Salud del Perú (MINSA).
 
-            <h2>Hematuria</h2>
+<br>
 
-            <p>
-                Es la presencia de sangre en la orina. Puede tener
-                diferentes causas y requiere una evaluación profesional
-                para determinar su origen.
-            </p>
+<a href="https://www.gob.pe/institucion/minsa/noticias/1417719-tu-hijo-tiene-infecciones-urinarias-frecuentes-podrian-ser-la-primera-senal-de-una-enfermedad-renal"
+target="_blank">
 
-        </div>
+Ver información del MINSA
 
-    </div>
+</a>
 
+<br><br>
 
-    <section class="prevencion">
+<strong>Fuente complementaria:</strong> EsSalud – Guía de práctica clínica para infección del tracto urinario.
 
-        <h2>🛡️ Cuidado del sistema urinario</h2>
+</div>
 
-        <ul>
-
-            <li>Mantener una hidratación adecuada.</li>
-
-            <li>Mantener buenos hábitos de higiene.</li>
-
-            <li>No automedicarse.</li>
-
-            <li>Consultar a un profesional ante síntomas persistentes.</li>
-
-            <li>Realizar controles médicos cuando sean recomendados.</li>
-
-        </ul>
-
-    </section>
+</div>
+</article>
 
 
-    <a class="volver" href="index.html">
-        ← Volver al inicio
-    </a>
+<!-- 2 -->
+
+<article class="card">
+
+<div class="imagen">
+<span>🪨</span>
+</div>
+
+<div class="card-content">
+
+<h2>2. Cálculos renales</h2>
+
+<p>
+Son depósitos sólidos de minerales y sales que pueden formarse
+dentro de los riñones o de las vías urinarias. Cuando se desplazan
+pueden producir dolor intenso y dificultar el paso de la orina.
+</p>
+
+<div class="fuente">
+
+<strong>Fuente oficial:</strong> Ministerio de Salud del Perú (MINSA).
+
+<br>
+
+<a href="https://www.gob.pe/institucion/minsa/noticias/1425092-reducir-el-consumo-de-sal-y-beber-mas-agua-previene-la-aparicion-de-calculos-en-los-rinones"
+target="_blank">
+
+Ver información del MINSA
+
+</a>
+
+<br><br>
+
+<strong>Fuente complementaria:</strong> MINSA – información sobre
+dolor y atención frente a los cálculos renales.
+
+</div>
+
+</div>
+</article>
+
+
+<!-- 3 -->
+
+<article class="card">
+
+<div class="imagen">
+<span>🫘</span>
+</div>
+
+<div class="card-content">
+
+<h2>3. Enfermedad renal crónica</h2>
+
+<p>
+Es una alteración progresiva de la función de los riñones.
+Su detección temprana es importante porque permite controlar
+factores de riesgo y reducir la progresión de la enfermedad.
+</p>
+
+<div class="fuente">
+
+<strong>Fuente oficial:</strong> Ministerio de Salud del Perú (MINSA).
+
+<br>
+
+<a href="https://www.gob.pe/institucion/minsa/campanas/68815-campana-para-la-prevencion-de-la-enfermedad-renal-cronica"
+target="_blank">
+
+Ver campaña del MINSA
+
+</a>
+
+<br><br>
+
+<strong>Fuente complementaria:</strong> MINSA – Estrategias para
+el abordaje de la enfermedad renal crónica en el primer nivel de atención.
+
+</div>
+
+</div>
+</article>
+
+
+<!-- 4 -->
+
+<article class="card">
+
+<div class="imagen">
+<span>💧</span>
+</div>
+
+<div class="card-content">
+
+<h2>4. Incontinencia urinaria</h2>
+
+<p>
+Es la pérdida involuntaria de orina. Puede presentarse por diferentes
+causas y afectar la calidad de vida de las personas, por lo que
+requiere una evaluación adecuada cuando es persistente.
+</p>
+
+<div class="fuente">
+
+<strong>Fuente:</strong> Ministerio de Salud del Perú (MINSA).
+
+<br>
+
+<a href="https://www.gob.pe/institucion/minsa/noticias/1423029-minsa-recomienda-el-cuidado-de-la-salud-urinaria-para-asegurar-un-envejecimiento-activo-y-saludable"
+target="_blank">
+
+Ver información del MINSA
+
+</a>
+
+</div>
+
+</div>
+</article>
+
+
+<!-- 5 -->
+
+<article class="card">
+
+<div class="imagen">
+<span>👨‍⚕️</span>
+</div>
+
+<div class="card-content">
+
+<h2>5. Prostatitis</h2>
+
+<p>
+Es la inflamación de la próstata. Puede estar relacionada con una
+infección bacteriana, aunque también puede presentarse sin una
+infección demostrable y asociarse con dolor pélvico crónico.
+</p>
+
+<div class="fuente">
+
+<strong>Fuente oficial:</strong> Ministerio de Salud del Perú (MINSA).
+
+<br>
+
+<a href="https://www.gob.pe/institucion/minsa/noticias/1415756-minsa-recomienda-habitos-saludables-para-prevenir-casos-de-prostatitis-en-varones-de-20-a-50-anos"
+target="_blank">
+
+Ver información del MINSA
+
+</a>
+
+</div>
+
+</div>
+</article>
+
+
+<!-- 6 -->
+
+<article class="card">
+
+<div class="imagen">
+<span>🫧</span>
+</div>
+
+<div class="card-content">
+
+<h2>6. Cistitis</h2>
+
+<p>
+Es una inflamación de la vejiga urinaria que con frecuencia está
+relacionada con una infección. Puede producir ardor al orinar,
+necesidad frecuente de orinar y dolor en la parte baja del abdomen.
+</p>
+
+<div class="fuente">
+
+<strong>Fuente:</strong> EsSalud – Seguro Social de Salud.
+
+<br>
+
+<a href="https://www.gob.pe/institucion/essalud/noticias/1325583-essalud-alerta-sobre-mayor-riesgo-de-infecciones-urinarias-durante-el-verano"
+target="_blank">
+
+Ver información de EsSalud
+
+</a>
+
+<br><br>
+
+<strong>Fuente complementaria:</strong> Repositorio institucional de EsSalud –
+Cistitis: epidemiología, causas, diagnóstico y manejo.
+
+</div>
+
+</div>
+</article>
+
+
+<!-- 7 -->
+
+<article class="card">
+
+<div class="imagen">
+<span>🩺</span>
+</div>
+
+<div class="card-content">
+
+<h2>7. Pielonefritis</h2>
+
+<p>
+Es una infección que afecta al riñón. Puede producirse cuando una
+infección urinaria asciende desde las vías urinarias hasta el tejido
+renal. Puede acompañarse de fiebre, dolor lumbar, náuseas o vómitos.
+</p>
+
+<div class="fuente">
+
+<strong>Fuente:</strong> EsSalud – Seguro Social de Salud.
+
+<br>
+
+<a href="https://www.gob.pe/institucion/essalud/noticias/1325583-essalud-alerta-sobre-mayor-riesgo-de-infecciones-urinarias-durante-el-verano"
+target="_blank">
+
+Ver información de EsSalud
+
+</a>
+
+<br><br>
+
+<strong>Fuente complementaria:</strong> Guías de práctica clínica
+de EsSalud sobre infección del tracto urinario.
+
+</div>
+
+</div>
+</article>
+
+</div>
+
+
+<!-- ===== PREVENCIÓN ===== -->
+
+<section class="prevencion">
+
+<h2>🛡️ Prevención y cuidado del sistema urinario</h2>
+
+<ul>
+
+<li>Mantener una adecuada hidratación.</li>
+
+<li>Evitar el consumo excesivo de sal.</li>
+
+<li>No automedicarse.</li>
+
+<li>No retener la orina durante períodos prolongados.</li>
+
+<li>Mantener hábitos de higiene adecuados.</li>
+
+<li>Consultar a un profesional de salud ante síntomas persistentes.</li>
+
+<li>Controlar enfermedades como diabetes e hipertensión.</li>
+
+</ul>
+
+<div class="fuente">
+
+<strong>Fuentes:</strong> Ministerio de Salud del Perú (MINSA) y
+Seguro Social de Salud (EsSalud).
+
+</div>
+
+</section>
+
+
+<!-- ===== AVISO ===== -->
+
+<div class="aviso">
+
+<strong>⚠️ Importante:</strong>
+Esta información tiene finalidad educativa y no sustituye la
+evaluación, diagnóstico o tratamiento realizado por un profesional
+de salud.
+
+</div>
 
 </main>
 
 
+<!-- ===== FOOTER ===== -->
+
 <footer>
-    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+
+Sistema Excretor · Proyecto de Anatomía · 2026
+
 </footer>
 
 </body>

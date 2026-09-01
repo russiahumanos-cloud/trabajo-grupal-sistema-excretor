@@ -1,264 +1,1329 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Órganos | Sistema Excretor</title>
 
 <style>
+
 *{
-    box-sizing:border-box;
     margin:0;
     padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
 }
 
 body{
-    font-family:Arial,sans-serif;
+    font-family:Arial, Helvetica, sans-serif;
     background:#020914;
     color:white;
+    line-height:1.7;
 }
+
+/* ================= NAVEGACIÓN ================= */
 
 nav{
     background:#01060e;
-    border-bottom:1px solid #1c3d5c;
-    padding:20px 5%;
+    border-bottom:1px solid #12385c;
+    padding:18px 30px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav-contenedor{
+    max-width:1200px;
+    margin:auto;
     display:flex;
     justify-content:space-between;
     align-items:center;
+    gap:20px;
 }
 
 .logo{
-    font-size:22px;
+    font-size:23px;
     font-weight:bold;
+    white-space:nowrap;
 }
 
 .logo span{
-    color:#35aaff;
+    color:#29a9ff;
 }
 
 .menu{
     display:flex;
-    gap:30px;
+    flex-wrap:wrap;
+    gap:22px;
+    justify-content:center;
 }
 
 .menu a{
-    color:white;
+    color:#ffffff;
     text-decoration:none;
     font-weight:bold;
+    transition:.3s;
 }
 
 .menu a:hover{
-    color:#35aaff;
+    color:#29a9ff;
 }
+
+/* ================= ENCABEZADO ================= */
 
 .encabezado{
     text-align:center;
-    padding:70px 20px 45px;
-    background:radial-gradient(circle,#073b68,#020914 65%);
+    padding:70px 20px;
+    background:
+    radial-gradient(circle at center,#07345a 0%,#031728 45%,#020914 100%);
 }
 
 .encabezado h1{
     font-family:Georgia,serif;
-    font-size:60px;
-    margin-bottom:15px;
-}
-
-.azul{
-    color:#35aaff;
-}
-
-.encabezado p{
-    color:#c9d9e8;
-    font-size:18px;
-}
-
-.contenido{
-    max-width:1100px;
-    margin:auto;
-    padding:40px 20px 70px;
-}
-
-.organos{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:25px;
-}
-
-.card{
-    background:#06182b;
-    border:1px solid #22527d;
-    border-radius:18px;
-    padding:30px;
-    transition:.3s;
-}
-
-.card:hover{
-    transform:translateY(-5px);
-    border-color:#35aaff;
-    box-shadow:0 0 25px #073b65;
-}
-
-.icono{
     font-size:55px;
     margin-bottom:15px;
 }
 
-.card h2{
-    color:#35aaff;
-    margin-bottom:15px;
+.azul{
+    color:#29a9ff;
 }
 
-.card p{
-    color:#d5e2ee;
-    line-height:1.7;
+.encabezado p{
+    max-width:850px;
+    margin:auto;
+    color:#c4d8e9;
+    font-size:18px;
 }
+
+/* ================= CONTENIDO ================= */
+
+.contenido{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+/* ================= TARJETAS ================= */
+
+.organos-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:60px;
+}
+
+.organo{
+    background:linear-gradient(145deg,#061b2e,#03111f);
+    border:1px solid #194666;
+    border-radius:18px;
+    padding:38px 30px;
+    text-align:center;
+    min-height:270px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    transition:.3s;
+}
+
+.organo:hover{
+    transform:translateY(-5px);
+    border-color:#29a9ff;
+    box-shadow:0 12px 35px rgba(0,0,0,.5);
+}
+
+/* ================= TARJETA RIÑONES ================= */
+
+.enlace-rinon{
+    text-decoration:none;
+    color:white;
+    cursor:pointer;
+    border-color:#168ddd;
+}
+
+.enlace-rinon:hover{
+    border-color:#29a9ff;
+    box-shadow:0 0 30px rgba(41,169,255,.25);
+}
+
+.icono{
+    font-size:48px;
+    margin-bottom:12px;
+}
+
+.organo h2{
+    font-size:23px;
+    margin-bottom:12px;
+    color:#ffffff;
+}
+
+.organo p{
+    color:#d0e0ee;
+    font-size:18px;
+}
+
+.ver-temas{
+    display:inline-block;
+    margin-top:18px;
+    color:#29a9ff;
+    font-weight:bold;
+    font-size:16px;
+}
+
+/* ================= SECCIÓN RIÑONES ================= */
+
+.rinon{
+    background:linear-gradient(145deg,#061b2e,#03111f);
+    border:1px solid #168ddd;
+    border-radius:24px;
+    padding:35px;
+    margin-bottom:50px;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+
+    /* IMPORTANTE PARA EL ENLACE */
+    scroll-margin-top:120px;
+}
+
+.rinon-titulo{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.rinon-titulo h2{
+    font-family:Georgia,serif;
+    font-size:40px;
+    color:#29a9ff;
+    margin-bottom:10px;
+}
+
+.rinon-titulo p{
+    color:#b9cede;
+}
+
+/* ================= SUBTEMAS ================= */
+
+.subtemas{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.subtema{
+    background:#020d19;
+    border:1px solid #194666;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.subtema:hover{
+    border-color:#29a9ff;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.subtema summary{
+    list-style:none;
+    cursor:pointer;
+    padding:22px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.subtema summary::-webkit-details-marker{
+    display:none;
+}
+
+.subtema-numero{
+    width:42px;
+    height:42px;
+    min-width:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#0b4168;
+    color:#fff;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.subtema h3{
+    flex:1;
+    font-size:18px;
+    color:#e8f5ff;
+}
+
+.flecha{
+    font-size:27px;
+    color:#29a9ff;
+    transition:.3s;
+}
+
+.subtema[open] .flecha{
+    transform:rotate(45deg);
+}
+
+.contenido-tema{
+    padding:0 25px 28px;
+    border-top:1px solid #163d58;
+    color:#c9d9e6;
+    animation:aparecer .4s ease;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(-5px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.contenido-tema h4{
+    color:#29a9ff;
+    margin-top:22px;
+    margin-bottom:8px;
+    font-size:18px;
+}
+
+.contenido-tema p{
+    margin-top:14px;
+}
+
+.contenido-tema ul{
+    margin:12px 0 0 25px;
+}
+
+.contenido-tema li{
+    margin-bottom:8px;
+}
+
+.dato{
+    background:#061a2a;
+    border-left:4px solid #29a9ff;
+    padding:15px;
+    margin-top:20px;
+    border-radius:8px;
+}
+
+/* ================= OTROS ÓRGANOS ================= */
+
+.otros{
+    margin-top:55px;
+}
+
+.otros h2{
+    text-align:center;
+    color:#29a9ff;
+    font-family:Georgia,serif;
+    font-size:34px;
+    margin-bottom:30px;
+}
+
+.otros-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.otros .organo{
+    min-height:220px;
+}
+
+/* ================= BOTÓN ================= */
 
 .volver{
+    text-align:center;
+    margin-top:55px;
+}
+
+.volver a{
     display:inline-block;
-    margin-top:35px;
-    padding:14px 24px;
-    background:#1467df;
-    border-radius:8px;
+    padding:13px 28px;
+    background:#0b75b7;
     color:white;
     text-decoration:none;
+    border-radius:10px;
     font-weight:bold;
+    transition:.3s;
 }
+
+.volver a:hover{
+    background:#159de8;
+    transform:translateY(-2px);
+}
+
+/* ================= FOOTER ================= */
 
 footer{
     text-align:center;
-    padding:30px;
+    padding:30px 20px;
+    border-top:1px solid #12385c;
+    color:#7894aa;
     background:#01060e;
-    color:#91a8bc;
+    margin-top:30px;
 }
 
-@media(max-width:700px){
-    nav{
-        flex-direction:column;
-        gap:20px;
-    }
+/* ================= CELULAR ================= */
 
-    .menu{
-        flex-wrap:wrap;
-        justify-content:center;
+@media(max-width:800px){
+
+    .nav-contenedor{
+        flex-direction:column;
     }
 
     .encabezado h1{
-        font-size:45px;
+        font-size:40px;
     }
 
-    .organos{
+    .organos-grid{
         grid-template-columns:1fr;
     }
+
+    .subtemas{
+        grid-template-columns:1fr;
+    }
+
+    .otros-grid{
+        grid-template-columns:1fr;
+    }
+
 }
+
 </style>
+
 </head>
+
 
 <body>
 
+
+<!-- ================= NAVEGACIÓN ================= -->
+
 <nav>
 
-    <div class="logo">
-        🫘 SISTEMA <span>EXCRETOR</span>
-    </div>
+<div class="nav-contenedor">
 
-    <div class="menu">
-        <a href="index.html">INICIO</a>
-        <a href="organos.html">ÓRGANOS</a>
-        <a href="funcionamiento.html">FUNCIONAMIENTO</a>
-        <a href="enfermedades.html">ENFERMEDADES</a>
-        <a href="bibliografia.html">BIBLIOGRAFÍA</a>
-    </div>
+<div class="logo">
+🫀 SISTEMA <span>EXCRETOR</span>
+</div>
+
+<div class="menu">
+
+<a href="index.html">INICIO</a>
+
+<a href="organos.html">ÓRGANOS</a>
+
+<a href="funcionamiento.html">FUNCIONAMIENTO</a>
+
+<a href="enfermedades.html">ENFERMEDADES</a>
+
+<a href="bibliografia.html">BIBLIOGRAFÍA</a>
+
+<a href="grupo.html">GRUPO</a>
+
+<a href="evidencias.html">EVIDENCIAS</a>
+
+</div>
+
+</div>
 
 </nav>
 
 
-<section class="encabezado">
+<!-- ================= ENCABEZADO ================= -->
 
-    <h1>Órganos del <span class="azul">Sistema Excretor</span></h1>
+<header class="encabezado">
 
-    <p>
-        Conozcamos las principales estructuras del sistema urinario.
-    </p>
+<h1>
+Órganos del <span class="azul">Sistema Excretor</span>
+</h1>
+
+<p>
+Conoce los principales órganos que participan en la formación,
+conducción, almacenamiento y eliminación de la orina.
+</p>
+
+</header>
+
+
+<!-- ================= CONTENIDO ================= -->
+
+<main class="contenido">
+
+
+<!-- ================= TARJETAS ================= -->
+
+<section class="organos-grid">
+
+
+<!-- ================================================= -->
+<!-- RIÑONES - AHORA ES UN ENLACE COMPLETO -->
+<!-- ================================================= -->
+
+<a href="organos.html#rinones" class="organo enlace-rinon">
+
+<div class="icono">🫘</div>
+
+<h2>RIÑONES</h2>
+
+<p>
+Filtran la sangre y eliminan sustancias de desecho
+formando la orina.
+</p>
+
+<span class="ver-temas">
+Ver información →
+</span>
+
+</a>
+
+
+<!-- ================= URÉTERES ================= -->
+
+<div class="organo">
+
+<div class="icono">〽️</div>
+
+<h2>URÉTERES</h2>
+
+<p>
+Transportan la orina desde los riñones hasta la vejiga.
+</p>
+
+</div>
+
+
+<!-- ================= VEJIGA ================= -->
+
+<div class="organo">
+
+<div class="icono">💧</div>
+
+<h2>VEJIGA</h2>
+
+<p>
+Almacena temporalmente la orina antes de su eliminación.
+</p>
+
+</div>
+
+
+<!-- ================= URETRA ================= -->
+
+<div class="organo">
+
+<div class="icono">🔬</div>
+
+<h2>URETRA</h2>
+
+<p>
+Conduce la orina desde la vejiga hacia el exterior.
+</p>
+
+</div>
+
 
 </section>
 
 
-<main class="contenido">
+<!-- ================================================= -->
+<!-- ================= INFORMACIÓN RIÑONES ============ -->
+<!-- ================================================= -->
 
-    <div class="organos">
-
-        <div class="card">
-
-            <div class="icono">🫘</div>
-
-            <h2>Riñones</h2>
-
-            <p>
-                Son dos órganos ubicados en la región posterior
-                del abdomen. Su función principal es filtrar la
-                sangre, eliminar sustancias de desecho y formar
-                la orina.
-            </p>
-
-        </div>
+<section class="rinon" id="rinones">
 
 
-        <div class="card">
+<div class="rinon-titulo">
 
-            <div class="icono">〽️</div>
+<h2>🫘 RIÑONES</h2>
 
-            <h2>Uréteres</h2>
+<p>
+Información anatómica y fisiológica de los riñones.
+</p>
 
-            <p>
-                Son dos conductos musculares que transportan
-                la orina desde cada riñón hasta la vejiga urinaria.
-            </p>
-
-        </div>
+</div>
 
 
-        <div class="card">
-
-            <div class="icono">💧</div>
-
-            <h2>Vejiga urinaria</h2>
-
-            <p>
-                Es un órgano muscular hueco que almacena
-                temporalmente la orina hasta que se produce
-                la micción.
-            </p>
-
-        </div>
+<div class="subtemas">
 
 
-        <div class="card">
+<!-- ================================================= -->
+<!-- TEMA 1 -->
+<!-- ================================================= -->
 
-            <div class="icono">🔬</div>
+<details class="subtema">
 
-            <h2>Uretra</h2>
+<summary>
 
-            <p>
-                Es el conducto que permite la salida de la orina
-                desde la vejiga hacia el exterior del organismo.
-            </p>
+<span class="subtema-numero">1</span>
 
-        </div>
+<h3>
+Definición: aparato excretor / sistema urinario
+</h3>
 
-    </div>
+<span class="flecha">+</span>
+
+</summary>
 
 
-    <a class="volver" href="index.html">
-        ← Volver al inicio
-    </a>
+<div class="contenido-tema">
+
+<p>
+El aparato excretor, específicamente el sistema urinario,
+es el conjunto de órganos especializados que participa en
+la eliminación de productos de desecho del metabolismo y
+en el mantenimiento de la homeostasis del organismo.
+</p>
+
+<p>
+Su función principal consiste en filtrar la sangre en los
+riñones para formar la orina. Esta contiene productos de
+desecho nitrogenados, como urea, creatinina y ácido úrico,
+además del exceso de agua, electrolitos y determinadas
+sustancias que deben ser eliminadas.
+</p>
+
+<h4>Principales funciones</h4>
+
+<ul>
+
+<li>
+Eliminar productos de desecho del metabolismo.
+</li>
+
+<li>
+Regular el volumen de agua del organismo.
+</li>
+
+<li>
+Mantener el equilibrio de electrolitos.
+</li>
+
+<li>
+Participar en el equilibrio ácido-base.
+</li>
+
+<li>
+Contribuir a la regulación de la presión arterial.
+</li>
+
+<li>
+Participar en funciones endocrinas.
+</li>
+
+</ul>
+
+<h4>Órganos que lo forman</h4>
+
+<ul>
+
+<li>
+<strong>Riñones:</strong>
+producen la orina mediante la filtración y procesamiento
+de la sangre.
+</li>
+
+<li>
+<strong>Uréteres:</strong>
+conducen la orina desde los riñones hasta la vejiga.
+</li>
+
+<li>
+<strong>Vejiga urinaria:</strong>
+almacena temporalmente la orina.
+</li>
+
+<li>
+<strong>Uretra:</strong>
+permite la eliminación de la orina hacia el exterior.
+</li>
+
+</ul>
+
+<div class="dato">
+
+<strong>Recorrido de la orina:</strong>
+
+<br><br>
+
+Riñones → uréteres → vejiga urinaria →
+uretra → exterior.
+
+</div>
+
+</div>
+
+</details>
+
+
+<!-- ================================================= -->
+<!-- TEMA 2 -->
+<!-- ================================================= -->
+
+<details class="subtema">
+
+<summary>
+
+<span class="subtema-numero">2</span>
+
+<h3>
+Riñones
+</h3>
+
+<span class="flecha">+</span>
+
+</summary>
+
+
+<div class="contenido-tema">
+
+<p>
+Los riñones son dos órganos pares situados en la región
+posterior del abdomen, a ambos lados de la columna vertebral.
+Tienen una forma característica semejante a un frijol y son
+fundamentales para conservar el equilibrio interno del organismo.
+</p>
+
+<h4>Características generales</h4>
+
+<p>
+En el adulto, cada riñón mide aproximadamente entre 10 y 12 cm
+de longitud. El riñón derecho suele encontrarse ligeramente más
+abajo que el izquierdo debido principalmente a la presencia
+del hígado.
+</p>
+
+<p>
+Cada riñón presenta dos caras, dos bordes y dos polos. En su
+borde medial se encuentra el hilio renal, por donde entran y
+salen estructuras como los vasos sanguíneos, nervios, vasos
+linfáticos y el uréter.
+</p>
+
+<h4>Organización interna</h4>
+
+<p>
+En el interior del riñón se distinguen la corteza renal y la
+médula renal. La médula contiene las pirámides renales, cuyos
+vértices forman las papilas renales. La orina pasa posteriormente
+hacia los cálices menores, cálices mayores y pelvis renal.
+</p>
+
+<h4>La nefrona</h4>
+
+<p>
+La nefrona es la unidad funcional del riñón. Cada riñón contiene
+aproximadamente un millón de nefronas. Está formada por un
+corpúsculo renal y un sistema tubular.
+</p>
+
+<p>
+El corpúsculo renal está compuesto por el glomérulo y la cápsula
+de Bowman. En estas estructuras comienza la filtración de la
+sangre. Posteriormente, los túbulos renales permiten procesos
+de reabsorción y secreción.
+</p>
+
+<h4>Funciones principales</h4>
+
+<ul>
+
+<li>Filtrar la sangre.</li>
+
+<li>Formar la orina.</li>
+
+<li>Regular el agua y los electrolitos.</li>
+
+<li>Participar en el equilibrio ácido-base.</li>
+
+<li>
+Ayudar a controlar la presión arterial mediante el sistema
+renina-angiotensina-aldosterona.
+</li>
+
+<li>Producir eritropoyetina.</li>
+
+<li>Participar en la activación de la vitamina D.</li>
+
+</ul>
+
+<div class="dato">
+
+<strong>Importancia:</strong>
+
+Los riñones permiten mantener condiciones relativamente
+constantes en el medio interno, eliminando sustancias
+innecesarias y regulando el agua, los electrolitos y el
+equilibrio ácido-base.
+
+</div>
+
+</div>
+
+</details>
+
+
+<!-- ================================================= -->
+<!-- TEMA 3 -->
+<!-- ================================================= -->
+
+<details class="subtema">
+
+<summary>
+
+<span class="subtema-numero">3</span>
+
+<h3>
+Morfología externa del riñón
+</h3>
+
+<span class="flecha">+</span>
+
+</summary>
+
+
+<div class="contenido-tema">
+
+<p>
+Los riñones presentan una forma característica semejante
+a un frijol. Se encuentran en la región posterior del abdomen
+y están protegidos por diferentes estructuras y tejidos.
+</p>
+
+<h4>Caras</h4>
+
+<p>
+Cada riñón posee una cara anterior y una cara posterior.
+La cara anterior se relaciona con diferentes órganos abdominales,
+mientras que la cara posterior se encuentra próxima a estructuras
+de la pared posterior del abdomen.
+</p>
+
+<h4>Bordes</h4>
+
+<ul>
+
+<li>
+<strong>Borde lateral:</strong>
+es convexo.
+</li>
+
+<li>
+<strong>Borde medial:</strong>
+es cóncavo y presenta el hilio renal.
+</li>
+
+</ul>
+
+<h4>Polos</h4>
+
+<p>
+Cada riñón presenta un polo superior y un polo inferior.
+Sobre el polo superior de cada riñón se encuentra una
+glándula suprarrenal.
+</p>
+
+<p>
+El riñón derecho se encuentra generalmente en una posición
+algo más inferior que el izquierdo debido al espacio ocupado
+por el hígado.
+</p>
+
+<h4>Hilio renal</h4>
+
+<p>
+El hilio renal se encuentra en el borde medial y constituye
+la zona por donde pasan importantes estructuras. Entre ellas
+se encuentran los vasos renales, nervios, vasos linfáticos
+y el uréter.
+</p>
+
+<h4>Cápsula renal</h4>
+
+<p>
+El riñón está cubierto directamente por una cápsula renal
+de tejido conectivo. Alrededor de esta se encuentran tejidos
+de protección, incluyendo grasa que ayuda a amortiguar y
+mantener la posición del órgano.
+</p>
+
+<h4>Tamaño aproximado</h4>
+
+<p>
+En un adulto, el riñón mide aproximadamente 10 a 12 cm de
+largo, aunque sus dimensiones pueden variar según la persona.
+</p>
+
+<div class="dato">
+
+<strong>Resumen:</strong>
+
+Externamente, el riñón presenta dos caras, dos bordes,
+dos polos, un hilio renal y estructuras protectoras que
+contribuyen a mantener su posición y protegerlo.
+
+</div>
+
+</div>
+
+</details>
+
+
+<!-- ================================================= -->
+<!-- TEMA 4 -->
+<!-- ================================================= -->
+
+<details class="subtema">
+
+<summary>
+
+<span class="subtema-numero">4</span>
+
+<h3>
+Morfología interna del riñón
+</h3>
+
+<span class="flecha">+</span>
+
+</summary>
+
+
+<div class="contenido-tema">
+
+<p>
+La morfología interna del riñón comprende las estructuras
+que se encuentran dentro del órgano y que participan en la
+formación y conducción de la orina.
+</p>
+
+<h4>Corteza renal</h4>
+
+<p>
+La corteza renal constituye la región externa del riñón y
+se encuentra inmediatamente debajo de la cápsula renal.
+Tiene un aspecto relativamente granular debido a la presencia
+de numerosos corpúsculos renales y túbulos.
+</p>
+
+<p>
+En la corteza se encuentran los corpúsculos renales, donde
+comienza el proceso de filtración de la sangre.
+</p>
+
+<h4>Médula renal</h4>
+
+<p>
+La médula renal se encuentra debajo de la corteza y está
+formada principalmente por las pirámides renales. Contiene
+estructuras tubulares y conductos colectores relacionados
+con el procesamiento y transporte de la orina.
+</p>
+
+<h4>Pirámides renales</h4>
+
+<p>
+Las pirámides renales tienen forma aproximadamente cónica.
+Su base se orienta hacia la corteza y su vértice, denominado
+papila renal, se dirige hacia el seno renal.
+</p>
+
+<p>
+La orina formada en las estructuras tubulares es conducida
+hacia la papila renal y posteriormente pasa a los cálices
+menores.
+</p>
+
+<h4>Columnas renales</h4>
+
+<p>
+Las columnas renales son prolongaciones de tejido cortical
+que se introducen entre las pirámides renales. Además de
+separar las pirámides, permiten el paso de vasos sanguíneos.
+</p>
+
+<h4>Papilas renales</h4>
+
+<p>
+Las papilas renales corresponden a los vértices de las
+pirámides renales. En ellas desembocan los conductos
+colectores, permitiendo que la orina pase hacia los
+cálices menores.
+</p>
+
+<h4>Cálices menores y mayores</h4>
+
+<p>
+Cada papila renal se relaciona con un cáliz menor. Varios
+cálices menores se unen para formar cálices mayores, que
+posteriormente drenan la orina hacia la pelvis renal.
+</p>
+
+<h4>Pelvis renal</h4>
+
+<p>
+La pelvis renal tiene una forma semejante a un embudo y
+recibe la orina procedente de los cálices mayores. Se
+continúa directamente con el uréter, que transporta la
+orina hacia la vejiga urinaria.
+</p>
+
+<h4>Seno renal</h4>
+
+<p>
+El seno renal es una cavidad relacionada con el hilio renal.
+En su interior se encuentran estructuras como la pelvis renal,
+los cálices, vasos sanguíneos, nervios y tejido adiposo.
+</p>
+
+<h4>La nefrona</h4>
+
+<p>
+La nefrona constituye la unidad funcional del riñón. Está
+formada por el corpúsculo renal y el túbulo renal. Su función
+incluye los procesos de filtración, reabsorción y secreción
+que permiten formar la orina.
+</p>
+
+<div class="dato">
+
+<strong>Recorrido de la orina dentro del riñón:</strong>
+
+<br><br>
+
+Conductos colectores → papila renal → cáliz menor →
+cáliz mayor → pelvis renal → uréter.
+
+</div>
+
+</div>
+
+</details>
+
+
+<!-- ================================================= -->
+<!-- TEMA 5 -->
+<!-- ================================================= -->
+
+<details class="subtema">
+
+<summary>
+
+<span class="subtema-numero">5</span>
+
+<h3>
+Fisiología renal
+</h3>
+
+<span class="flecha">+</span>
+
+</summary>
+
+
+<div class="contenido-tema">
+
+<p>
+La fisiología renal estudia los procesos mediante los cuales
+los riñones filtran la sangre, forman la orina y regulan
+diferentes variables del organismo. Estos procesos son
+esenciales para mantener la homeostasis.
+</p>
+
+<h4>Filtración glomerular</h4>
+
+<p>
+La filtración glomerular es el primer paso de la formación
+de la orina. Se produce en el corpúsculo renal, donde parte
+del plasma sanguíneo atraviesa la barrera de filtración y
+entra en la cápsula de Bowman.
+</p>
+
+<p>
+La tasa de filtración glomerular (TFG) en un adulto sano es
+aproximadamente de 120 a 125 mL por minuto, aunque puede
+variar según diferentes condiciones fisiológicas.
+</p>
+
+<h4>Autorregulación renal</h4>
+
+<p>
+Los riñones poseen mecanismos que ayudan a mantener
+relativamente estable el flujo sanguíneo renal y la
+filtración glomerular frente a cambios de la presión arterial.
+</p>
+
+<p>
+Entre estos mecanismos se encuentran la respuesta miogénica
+y la retroalimentación tubuloglomerular.
+</p>
+
+<h4>Aparato yuxtaglomerular</h4>
+
+<p>
+El aparato yuxtaglomerular es una estructura especializada
+ubicada cerca del glomérulo. Participa en la regulación de
+la presión arterial y de la filtración renal mediante la
+liberación de renina.
+</p>
+
+<h4>Reabsorción tubular</h4>
+
+<p>
+Después de la filtración, muchas sustancias útiles son
+recuperadas por los túbulos renales y devueltas a la sangre.
+Este proceso se denomina reabsorción tubular.
+</p>
+
+<p>
+Se reabsorben sustancias como agua, glucosa, aminoácidos
+y diferentes electrolitos, dependiendo de las necesidades
+del organismo.
+</p>
+
+<h4>Secreción tubular</h4>
+
+<p>
+La secreción tubular consiste en el paso de determinadas
+sustancias desde la sangre hacia el interior de los túbulos
+renales. Este proceso ayuda a eliminar sustancias innecesarias
+y contribuye a la regulación del equilibrio ácido-base.
+</p>
+
+<h4>Asa de Henle</h4>
+
+<p>
+El asa de Henle es una parte del túbulo renal que desempeña
+un papel importante en la concentración de la orina. Presenta
+una rama descendente y una rama ascendente con características
+diferentes respecto a la permeabilidad al agua y al transporte
+de solutos.
+</p>
+
+<h4>Mecanismo de contracorriente</h4>
+
+<p>
+El mecanismo de contracorriente permite establecer y mantener
+un gradiente osmótico en la médula renal. Este gradiente es
+fundamental para que los riñones puedan concentrar la orina
+y conservar agua cuando el organismo lo necesita.
+</p>
+
+<h4>Hormona antidiurética (ADH)</h4>
+
+<p>
+La hormona antidiurética, también llamada vasopresina, aumenta
+la permeabilidad al agua de determinadas partes del túbulo
+renal, especialmente de los conductos colectores. Esto
+favorece la reabsorción de agua y permite producir una
+orina más concentrada.
+</p>
+
+<h4>Aldosterona</h4>
+
+<p>
+La aldosterona favorece la reabsorción de sodio y aumenta
+la secreción de potasio en segmentos específicos de la
+nefrona. Participa de esta manera en el control del volumen
+de líquido y del equilibrio de electrolitos.
+</p>
+
+<h4>Sistema renina-angiotensina-aldosterona</h4>
+
+<p>
+El sistema renina-angiotensina-aldosterona, conocido como
+SRAA, participa en la regulación de la presión arterial y
+del equilibrio de sodio y agua.
+</p>
+
+<p>
+Cuando determinadas condiciones disminuyen la perfusión renal,
+las células yuxtaglomerulares pueden liberar renina. Esto
+inicia una serie de reacciones que producen angiotensina II,
+sustancia que favorece la regulación de la presión arterial
+y estimula la liberación de aldosterona.
+</p>
+
+<h4>Equilibrio ácido-base</h4>
+
+<p>
+Los riñones participan en el mantenimiento del pH de la sangre
+mediante la regulación de la excreción de hidrogeniones y la
+conservación o producción de bicarbonato.
+</p>
+
+<h4>Formación de la orina</h4>
+
+<p>
+La formación de la orina depende principalmente de tres
+procesos: filtración glomerular, reabsorción tubular y
+secreción tubular. El resultado final es un líquido que
+contiene sustancias que el organismo necesita eliminar.
+</p>
+
+<h4>Concentración de la orina</h4>
+
+<p>
+Los riñones pueden producir una orina más concentrada o más
+diluida dependiendo del estado de hidratación del organismo.
+La ADH y el gradiente osmótico de la médula renal tienen un
+papel fundamental en este proceso.
+</p>
+
+<h4>Funciones endocrinas</h4>
+
+<ul>
+
+<li>
+<strong>Eritropoyetina:</strong>
+los riñones producen esta hormona, que estimula la producción
+de glóbulos rojos.
+</li>
+
+<li>
+<strong>Vitamina D:</strong>
+los riñones participan en la activación de la vitamina D,
+importante para el metabolismo del calcio.
+</li>
+
+<li>
+<strong>Renina:</strong>
+participa en la regulación de la presión arterial mediante
+el SRAA.
+</li>
+
+</ul>
+
+<h4>Importancia de la fisiología renal</h4>
+
+<p>
+La actividad de los riñones es indispensable para conservar
+la homeostasis. Alteraciones importantes de la función renal
+pueden provocar acumulación de sustancias de desecho, cambios
+en el equilibrio de líquidos y electrolitos y alteraciones
+del equilibrio ácido-base.
+</p>
+
+<div class="dato">
+
+<strong>
+Los tres procesos fundamentales de la formación de orina:
+</strong>
+
+<br><br>
+
+1. Filtración glomerular →
+
+2. Reabsorción tubular →
+
+3. Secreción tubular.
+
+</div>
+
+</div>
+
+</details>
+
+
+</div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- OTROS ÓRGANOS -->
+<!-- ================================================= -->
+
+<section class="otros">
+
+<h2>Otros órganos del sistema urinario</h2>
+
+
+<div class="otros-grid">
+
+
+<div class="organo">
+
+<div class="icono">〽️</div>
+
+<h2>URÉTERES</h2>
+
+<p>
+Son dos conductos musculares que transportan la orina
+desde la pelvis renal hasta la vejiga urinaria mediante
+movimientos peristálticos.
+</p>
+
+</div>
+
+
+<div class="organo">
+
+<div class="icono">💧</div>
+
+<h2>VEJIGA URINARIA</h2>
+
+<p>
+Es un órgano muscular hueco que almacena temporalmente
+la orina antes de su eliminación. Su pared puede
+distenderse a medida que aumenta el volumen de orina.
+</p>
+
+</div>
+
+
+<div class="organo">
+
+<div class="icono">🔬</div>
+
+<h2>URETRA</h2>
+
+<p>
+Es el conducto que permite la salida de la orina desde
+la vejiga hacia el exterior del organismo.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- ================= BOTÓN ================= -->
+
+<div class="volver">
+
+<a href="index.html">
+← Volver al inicio
+</a>
+
+</div>
+
 
 </main>
 
 
+<!-- ================= FOOTER ================= -->
+
 <footer>
-    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+
+TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+
 </footer>
 
+
 </body>
-</html>
+
+</html> 

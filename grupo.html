@@ -26,6 +26,8 @@ nav{
     display:flex;
     justify-content:space-between;
     align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
 }
 
 .logo{
@@ -40,6 +42,7 @@ nav{
 .menu{
     display:flex;
     gap:25px;
+    flex-wrap:wrap;
 }
 
 .menu a{
@@ -54,14 +57,14 @@ nav{
 
 .encabezado{
     text-align:center;
-    padding:75px 20px 50px;
+    padding:85px 20px 60px;
     background:radial-gradient(circle,#073b68,#020914 65%);
 }
 
 .encabezado h1{
     font-family:Georgia,serif;
     font-size:60px;
-    margin-bottom:15px;
+    margin-bottom:18px;
 }
 
 .azul{
@@ -70,111 +73,151 @@ nav{
 
 .encabezado p{
     color:#c9d9e8;
-    font-size:18px;
+    font-size:19px;
 }
 
 .contenido{
-    max-width:1000px;
+    max-width:1050px;
     margin:auto;
-    padding:45px 20px 70px;
+    padding:50px 20px 80px;
 }
 
 .datos{
     display:grid;
     grid-template-columns:repeat(2,1fr);
-    gap:20px;
-    margin-bottom:35px;
+    gap:22px;
+    margin-bottom:50px;
 }
 
 .dato{
-    background:#06182b;
+    background:linear-gradient(145deg,#06182b,#041221);
     border:1px solid #22527d;
-    border-radius:16px;
-    padding:25px;
+    border-radius:18px;
+    padding:28px;
+    transition:.3s;
+}
+
+.dato:hover{
+    transform:translateY(-5px);
+    border-color:#35aaff;
+    box-shadow:0 0 25px #073b65;
 }
 
 .dato h2{
     color:#35aaff;
-    font-size:18px;
-    margin-bottom:10px;
+    font-size:17px;
+    margin-bottom:12px;
 }
 
 .dato p{
-    color:#d5e2ee;
+    color:#e0edf7;
     font-size:18px;
+    line-height:1.5;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.titulo h2{
+    font-family:Georgia,serif;
+    font-size:35px;
+}
+
+.titulo p{
+    color:#91a8bc;
+    margin-top:8px;
 }
 
 .integrantes{
-    background:#06182b;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.integrante{
+    background:linear-gradient(145deg,#06182b,#041221);
     border:1px solid #22527d;
     border-radius:18px;
-    padding:35px;
-}
-
-.integrantes h2{
-    color:#35aaff;
-    margin-bottom:25px;
-}
-
-.persona{
+    padding:28px;
     display:flex;
     align-items:center;
-    gap:18px;
-    padding:18px;
-    margin-bottom:12px;
-    background:#0b233d;
-    border-radius:12px;
+    gap:20px;
+    transition:.3s;
+}
+
+.integrante:hover{
+    transform:translateY(-6px);
+    border-color:#35aaff;
+    box-shadow:0 0 28px #073b65;
 }
 
 .numero{
-    width:45px;
-    height:45px;
+    min-width:58px;
+    height:58px;
     border-radius:50%;
-    background:#1467df;
+    background:linear-gradient(145deg,#1467df,#08458f);
     display:flex;
-    align-items:center;
     justify-content:center;
+    align-items:center;
+    font-size:23px;
     font-weight:bold;
 }
 
-.persona p{
-    font-size:17px;
+.integrante h3{
+    font-size:18px;
+    line-height:1.4;
 }
 
-.pendiente{
-    color:#8fa8bd;
-    font-style:italic;
+.integrante:last-child{
+    grid-column:1 / -1;
+    max-width:510px;
+    width:100%;
+    margin:auto;
 }
 
 .volver{
-    display:inline-block;
-    margin-top:30px;
-    padding:14px 24px;
-    background:#1467df;
-    border-radius:8px;
+    display:block;
+    width:max-content;
+    margin:45px auto 0;
+    padding:15px 28px;
+    background:linear-gradient(135deg,#1467df,#0a4b9b);
+    border-radius:10px;
     color:white;
     text-decoration:none;
     font-weight:bold;
 }
 
+.volver:hover{
+    box-shadow:0 0 20px #1467df;
+}
+
 footer{
     text-align:center;
-    padding:30px;
+    padding:32px;
     background:#01060e;
+    border-top:1px solid #1c3d5c;
     color:#91a8bc;
 }
 
-@media(max-width:700px){
+footer strong{
+    color:#35aaff;
+}
+
+@media(max-width:750px){
 
     nav{
-        flex-direction:column;
-        gap:20px;
+        justify-content:center;
+    }
+
+    .logo{
+        width:100%;
+        text-align:center;
     }
 
     .menu{
-        flex-wrap:wrap;
         justify-content:center;
-        gap:12px;
     }
 
     .encabezado h1{
@@ -183,6 +226,15 @@ footer{
 
     .datos{
         grid-template-columns:1fr;
+    }
+
+    .integrantes{
+        grid-template-columns:1fr;
+    }
+
+    .integrante:last-child{
+        grid-column:auto;
+        max-width:none;
     }
 }
 </style>
@@ -207,10 +259,11 @@ footer{
 
 </nav>
 
-
 <section class="encabezado">
 
-    <h1>Trabajo <span class="azul">Grupal</span></h1>
+    <h1>
+        Trabajo <span class="azul">Grupal</span>
+    </h1>
 
     <p>
         Exposición de Anatomía · Sistema Excretor
@@ -218,101 +271,69 @@ footer{
 
 </section>
 
-
 <main class="contenido">
-
 
     <section class="datos">
 
         <div class="dato">
-
             <h2>📚 CURSO</h2>
-
             <p>Anatomía</p>
-
         </div>
 
-
         <div class="dato">
-
             <h2>🫘 TEMA</h2>
-
             <p>Sistema Excretor</p>
-
         </div>
 
-
         <div class="dato">
-
             <h2>🧑‍🏫 DOCENTE</h2>
-
-            <p class="pendiente">Por completar</p>
-
+            <p>Lic. Vladimir Carlos Visa Delgado</p>
         </div>
-
 
         <div class="dato">
-
             <h2>🏫 INSTITUCIÓN</h2>
-
             <p>Instituto Antonio Lorena de Cusco</p>
-
         </div>
 
     </section>
 
+    <section>
 
-    <section class="integrantes">
-
-        <h2>👥 Integrantes del grupo</h2>
-
-
-        <div class="persona">
-
-            <div class="numero">1</div>
-
-            <p>
-                Russell Alexis Humana Gutierres
-            </p>
-
+        <div class="titulo">
+            <h2>👥 Integrantes del grupo</h2>
+            <p>Ordenados alfabéticamente por apellido</p>
         </div>
 
+        <div class="integrantes">
 
-        <div class="persona">
+            <div class="integrante">
+                <div class="numero">1</div>
+                <h3>Huallpa Cañari, Luz</h3>
+            </div>
 
-            <div class="numero">2</div>
+            <div class="integrante">
+                <div class="numero">2</div>
+                <h3>Huallpatuiro Bautista, Fabiola</h3>
+            </div>
 
-            <p>
-                Fabiola Fuallpatuiro Bautista
-            </p>
+            <div class="integrante">
+                <div class="numero">3</div>
+                <h3>Huaman Gutierrez, Russell Alexis</h3>
+            </div>
 
-        </div>
+            <div class="integrante">
+                <div class="numero">4</div>
+                <h3>Quispe Merma, Yakely Jaddy</h3>
+            </div>
 
-
-        <div class="persona">
-
-            <div class="numero">3</div>
-
-            <p class="pendiente">
-                Integrante pendiente
-            </p>
-
-        </div>
-
-
-        <div class="persona">
-
-            <div class="numero">4</div>
-
-            <p class="pendiente">
-                Integrante pendiente
-            </p>
+            <div class="integrante">
+                <div class="numero">5</div>
+                <h3>Santa Cruz Huillca, Gloria Marieta</h3>
+            </div>
 
         </div>
-
 
     </section>
-
 
     <a class="volver" href="index.html">
         ← Volver al inicio
@@ -320,9 +341,9 @@ footer{
 
 </main>
 
-
 <footer>
-    TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+    <strong>TRABAJO GRUPAL</strong>
+    · ANATOMÍA · SISTEMA EXCRETOR
 </footer>
 
 </body>

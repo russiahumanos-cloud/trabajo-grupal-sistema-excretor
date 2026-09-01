@@ -4,28 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Bibliografía | Sistema Excretor</title>
+<title>Bibliografía - Sistema Excretor</title>
 
 <style>
+
 *{
-    box-sizing:border-box;
     margin:0;
     padding:0;
+    box-sizing:border-box;
 }
 
 body{
-    font-family:Arial,sans-serif;
+    font-family:Arial, sans-serif;
     background:#020914;
     color:white;
 }
 
+/* MENÚ */
+
 nav{
+    min-height:80px;
     background:#01060e;
     border-bottom:1px solid #1c3d5c;
-    padding:20px 5%;
     display:flex;
-    justify-content:space-between;
     align-items:center;
+    justify-content:space-between;
+    padding:20px 5%;
+    position:sticky;
+    top:0;
+    z-index:10;
 }
 
 .logo{
@@ -39,103 +46,115 @@ nav{
 
 .menu{
     display:flex;
-    gap:30px;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
 }
 
 .menu a{
     color:white;
     text-decoration:none;
     font-weight:bold;
+    transition:.3s;
 }
 
 .menu a:hover{
-    color:#35aaff;
+    color:#36adff;
 }
 
-.encabezado{
+/* PORTADA */
+
+.hero{
+    padding:70px 8%;
     text-align:center;
-    padding:70px 20px 45px;
-    background:radial-gradient(circle,#073b68,#020914 65%);
+
+    background:
+    radial-gradient(circle at 50% 20%, #06366b 0%, #031a32 35%, #020914 75%);
 }
 
-.encabezado h1{
+.hero h1{
     font-family:Georgia,serif;
-    font-size:58px;
+    font-size:55px;
     margin-bottom:15px;
 }
 
 .azul{
-    color:#35aaff;
+    color:#299ff2;
 }
 
-.encabezado p{
+.hero p{
     color:#c9d9e8;
     font-size:18px;
+    line-height:1.6;
 }
+
+/* CONTENIDO */
 
 .contenido{
-    max-width:950px;
-    margin:auto;
-    padding:45px 20px 70px;
+    padding:50px 7% 80px;
 }
 
-.fuente{
+/* TARJETAS */
+
+.tema{
     background:#06182b;
     border:1px solid #22527d;
     border-radius:16px;
-    padding:25px;
-    margin-bottom:20px;
+    padding:30px;
+    margin-bottom:30px;
     transition:.3s;
 }
 
-.fuente:hover{
-    transform:translateY(-4px);
-    border-color:#35aaff;
-    box-shadow:0 0 20px #073b65;
+.tema:hover{
+    border-color:#36adff;
+    box-shadow:0 0 25px #073b65;
+    transform:translateY(-3px);
 }
 
-.numero{
-    color:#35aaff;
-    font-size:24px;
-    font-weight:bold;
-    margin-bottom:10px;
+.tema h2{
+    color:#32aaff;
+    font-family:Georgia,serif;
+    font-size:25px;
+    margin-bottom:20px;
+    border-bottom:1px solid #22527d;
+    padding-bottom:12px;
 }
 
-.fuente h2{
-    margin-bottom:10px;
-}
-
-.fuente p{
+.tema p{
     color:#d5e2ee;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* REFERENCIAS */
+
+.referencia{
+    background:#031221;
+    border-left:4px solid #299ff2;
+    border-radius:8px;
+    padding:16px 18px;
+    margin:12px 0;
+    color:#dbe8f5;
     line-height:1.7;
 }
 
-.fuente a{
-    display:inline-block;
-    margin-top:12px;
-    color:#48b8ff;
-    text-decoration:none;
+.referencia strong{
+    color:#36adff;
 }
 
-.volver{
-    display:inline-block;
-    margin-top:20px;
-    padding:14px 24px;
-    background:#1467df;
-    border-radius:8px;
-    color:white;
-    text-decoration:none;
-    font-weight:bold;
-}
+/* PIE */
 
 footer{
-    text-align:center;
     padding:30px;
+    text-align:center;
     background:#01060e;
     color:#91a8bc;
+    border-top:1px solid #1c3d5c;
 }
 
-@media(max-width:700px){
+/* CELULAR */
+
+@media(max-width:900px){
 
     nav{
         flex-direction:column;
@@ -143,19 +162,41 @@ footer{
     }
 
     .menu{
-        flex-wrap:wrap;
-        justify-content:center;
         gap:15px;
     }
 
-    .encabezado h1{
-        font-size:43px;
+    .hero h1{
+        font-size:45px;
     }
+
+    .contenido{
+        padding:40px 5%;
+    }
+
 }
+
+@media(max-width:550px){
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .tema{
+        padding:22px;
+    }
+
+    .tema h2{
+        font-size:21px;
+    }
+
+}
+
 </style>
 </head>
 
 <body>
+
+<!-- MENÚ -->
 
 <nav>
 
@@ -164,113 +205,239 @@ footer{
     </div>
 
     <div class="menu">
+
         <a href="index.html">INICIO</a>
+
         <a href="organos.html">ÓRGANOS</a>
+
         <a href="funcionamiento.html">FUNCIONAMIENTO</a>
+
         <a href="enfermedades.html">ENFERMEDADES</a>
+
         <a href="bibliografia.html">BIBLIOGRAFÍA</a>
+
+        <a href="grupo.html">GRUPO</a>
+
     </div>
 
 </nav>
 
 
-<section class="encabezado">
+<!-- PORTADA -->
 
-    <h1>Bibliografía <span class="azul">académica</span></h1>
+<section class="hero">
+
+    <h1>
+        📚 <span class="azul">Bibliografía</span>
+    </h1>
 
     <p>
-        Fuentes utilizadas para la elaboración de la exposición.
+        Fuentes bibliográficas utilizadas para la elaboración
+        del trabajo sobre el Sistema Excretor.
     </p>
 
 </section>
 
 
-<main class="contenido">
+<!-- BIBLIOGRAFÍA -->
+
+<section class="contenido">
 
 
-    <div class="fuente">
+    <!-- TEMA 1 -->
 
-        <div class="numero">01</div>
+    <div class="tema">
 
-        <h2>OpenStax</h2>
+        <h2>
+            1. DEFINICIÓN: APARATO EXCRETOR / SISTEMA URINARIO
+        </h2>
 
-        <p>
-            Anatomía y fisiología humana. Recurso educativo
-            universitario sobre la estructura y funcionamiento
-            del sistema urinario.
-        </p>
+        <div class="referencia">
+            <strong>1.</strong>
+            Tortora GJ, Derrickson B.
+            Principios de anatomía y fisiología.
+            15.ª ed. Ciudad de México: Editorial Médica Panamericana; 2018.
+        </div>
 
-        <a href="https://openstax.org/" target="_blank">
-            Consultar fuente →
-        </a>
-
-    </div>
-
-
-    <div class="fuente">
-
-        <div class="numero">02</div>
-
-        <h2>MedlinePlus</h2>
-
-        <p>
-            Información médica y educativa sobre los riñones,
-            las vías urinarias y diferentes enfermedades
-            relacionadas con el sistema urinario.
-        </p>
-
-        <a href="https://medlineplus.gov/spanish/kidneydiseases.html" target="_blank">
-            Consultar fuente →
-        </a>
+        <div class="referencia">
+            <strong>2.</strong>
+            Mayo Clinic.
+            Sistema urinario: órganos y funciones.
+            Rochester: Mayo Foundation for Medical Education and Research.
+        </div>
 
     </div>
 
 
-    <div class="fuente">
+    <!-- TEMA 2 -->
 
-        <div class="numero">03</div>
+    <div class="tema">
 
-        <h2>National Institute of Diabetes and Digestive and Kidney Diseases</h2>
+        <h2>
+            2. RIÑONES
+        </h2>
 
-        <p>
-            Información científica sobre la función de los riñones,
-            las enfermedades renales y el cuidado del sistema urinario.
-        </p>
+        <div class="referencia">
+            <strong>1.</strong>
+            Ross MH, Pawlina W.
+            Histología: texto y atlas. Correlación con biología celular y molecular.
+            8.ª ed. Barcelona: Wolters Kluwer; 2020.
+        </div>
 
-        <a href="https://www.niddk.nih.gov/" target="_blank">
-            Consultar fuente →
-        </a>
+        <div class="referencia">
+            <strong>2.</strong>
+            Hall JE.
+            Guyton y Hall. Tratado de fisiología médica.
+            14.ª ed. Barcelona: Elsevier; 2021.
+        </div>
 
-    </div>
-
-
-    <div class="fuente">
-
-        <div class="numero">04</div>
-
-        <h2>Manual MSD</h2>
-
-        <p>
-            Manual médico con información sobre anatomía,
-            funcionamiento y enfermedades del aparato urinario.
-        </p>
-
-        <a href="https://www.msdmanuals.com/es/" target="_blank">
-            Consultar fuente →
-        </a>
+        <div class="referencia">
+            <strong>3.</strong>
+            Boron WF, Boulpaep EL.
+            Fisiología médica.
+            3.ª ed. Barcelona: Elsevier; 2017.
+        </div>
 
     </div>
 
 
-    <a class="volver" href="index.html">
-        ← Volver al inicio
-    </a>
+    <!-- TEMA 3 -->
 
-</main>
+    <div class="tema">
 
+        <h2>
+            3. MORFOLOGÍA EXTERNA DEL RIÑÓN
+        </h2>
+
+        <div class="referencia">
+            <strong>1.</strong>
+            Hall JE.
+            Guyton y Hall. Tratado de fisiología médica.
+            14.ª ed. Barcelona: Elsevier; 2021.
+        </div>
+
+        <div class="referencia">
+            <strong>2.</strong>
+            Ross MH, Pawlina W.
+            Histología: texto y atlas. Correlación con biología celular y molecular.
+            8.ª ed. Barcelona: Wolters Kluwer; 2020.
+        </div>
+
+        <div class="referencia">
+            <strong>3.</strong>
+            Organización Mundial de la Salud.
+            Enfermedad renal crónica.
+            Ginebra: OMS.
+        </div>
+
+    </div>
+
+
+    <!-- TEMA 4 -->
+
+    <div class="tema">
+
+        <h2>
+            4. MORFOLOGÍA INTERNA DEL RIÑÓN
+        </h2>
+
+        <div class="referencia">
+            <strong>1.</strong>
+            OpenStax.
+            Anatomía macroscópica del riñón.
+            Houston: OpenStax; 2022.
+        </div>
+
+        <div class="referencia">
+            <strong>2.</strong>
+            Garza FA, Leslie SW.
+            Anatomy, Abdomen and Pelvis: Kidneys.
+            Treasure Island (FL): StatPearls Publishing.
+        </div>
+
+        <div class="referencia">
+            <strong>3.</strong>
+            Zingg B.
+            The Kidneys—Exterior and Interior Structures.
+            Las Positas College: Medicine LibreTexts.
+        </div>
+
+    </div>
+
+
+    <!-- TEMA 5 -->
+
+    <div class="tema">
+
+        <h2>
+            5. FISIOLOGÍA RENAL
+        </h2>
+
+        <div class="referencia">
+            <strong>1.</strong>
+            Ogobuiro I, Tuma F.
+            Physiology, Renal.
+            StatPearls [Internet].
+            Treasure Island (FL): StatPearls Publishing; 2026.
+        </div>
+
+        <div class="referencia">
+            <strong>2.</strong>
+            Dalal R, Bruss ZS, Sehdev JS.
+            Physiology, Renal Blood Flow and Filtration.
+            StatPearls [Internet].
+            Treasure Island (FL): StatPearls Publishing.
+        </div>
+
+        <div class="referencia">
+            <strong>3.</strong>
+            Kaufman DP, Basit H, Knohl SJ.
+            Physiology, Glomerular Filtration Rate.
+            StatPearls [Internet].
+            Treasure Island (FL): StatPearls Publishing.
+        </div>
+
+        <div class="referencia">
+            <strong>4.</strong>
+            Chen JS, Sabir S, Al Khalili Y.
+            Physiology, Osmoregulation and Excretion.
+            StatPearls [Internet].
+            Treasure Island (FL): StatPearls Publishing.
+        </div>
+
+        <div class="referencia">
+            <strong>5.</strong>
+            OpenStax.
+            Anatomy and Physiology 2e.
+            Physiology of Urine Formation.
+        </div>
+
+        <div class="referencia">
+            <strong>6.</strong>
+            OpenStax.
+            Anatomy and Physiology 2e.
+            Tubular Reabsorption.
+        </div>
+
+        <div class="referencia">
+            <strong>7.</strong>
+            OpenStax.
+            Anatomy and Physiology 2e.
+            Endocrine Regulation of Kidney Function.
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<!-- PIE -->
 
 <footer>
+
     TRABAJO GRUPAL · ANATOMÍA · SISTEMA EXCRETOR
+
 </footer>
 
 </body>
